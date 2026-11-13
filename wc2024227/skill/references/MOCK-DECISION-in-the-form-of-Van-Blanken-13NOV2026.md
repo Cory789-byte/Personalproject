@@ -167,10 +167,24 @@ processed on 30 May as "Part Completed", the only claim in the period not record
 after the direction [9A p 15]. The Regulator's pleading describes the pay issues as "remedied in a timely manner"
 [¶ 207].
 
-[18] His paid pandemic leave request of 20 February 2024 was declined twice, and approved on his third submission
-[¶¶ 114–123]. The Regulator pleads that the attachments were in fact present when the later decline was made
-[¶¶ 133–135]. Ms Earl's evidence is that the second decline "appears to have been made in error" (A2) [Outline 4].
-[9A p 13]
+[18] On 20 February 2024 Mr Shepherd told Ms Taylor he had tested positive, and she asked him to send her the
+evidence "so she could submit it in MyHR" [¶ 136]. She then asked him to submit the request himself [¶ 132]. It is not
+alleged that any other Switchboard employee had to do so [¶ 142]. He submitted it that morning, with the attachment
+[¶¶ 114–115].
+- On 21 February she declined it because "the minimum period for Covid leave was 5 days for a positive staff member",
+  and noted that "the statutory declaration you provided was sufficient evidence" [¶¶ 137–138].
+- On 29 February she declined it again because, "on her assessment, the required statutory declaration was not
+  attached" [¶ 133]. It was attached [¶ 134].
+- His third submission, which Ms Earl describes as "the same material", was approved by Ms Taylor 13 minutes and
+  35 seconds after he made it [¶¶ 120, 124].
+
+The power to approve or not approve that leave was sub-delegated to "a Band 9 delegate", and the Instrument does not
+permit further sub-delegation [¶¶ 127–128]. It is not alleged that Ms Taylor was a Band 9 delegate, and the Regulator
+does not identify who exercised the power [¶¶ 129, 131].
+
+Ms Taylor's outline gives no account of either decline. The Regulator pleads "human error by Ms Taylor on the
+background of high work demands" [¶ 135]. Ms Earl, who had no personal dealings with Mr Shepherd, says the second
+decline "also appears to have been made in error" (A2) [Outline 4]. [9A p 13]
 
 *The roster and fatigue* (Van Blanken [17]–[23]: the request, the answer, and how long it took)
 
@@ -344,9 +358,13 @@ Ms Taylor's evidence that HR had confirmed the agreement continued to apply is n
 - the corrections Payroll directed on 3 May had not been made on 13 May, were still awaited on 21 May, were
   "Part Completed" on 30 May, and reached a payslip only after 33 days, and in one case 425 days [16]–[17];
 - "Remedied in a timely manner" is not borne out by those dates; and
-- the paid leave was declined twice, the second time in error [18].
+- the paid leave took four provisions of the same evidence: once to the Manager at her request, then three
+  submissions. It was declined twice, on two different grounds. The Regulator does not say who held the power to
+  decline it [18].
 
-Human error against a background of high work demands may explain those events. It does not make them reasonable.
+Human error against a background of high work demands may explain some of those events. It does not explain a
+second decline, for want of a statutory declaration, of evidence the Manager already held and had called
+"sufficient" eight days earlier [18]. None of it was reasonable, whatever the explanation.
 
 [43] The request of 15 May 2024 that Mr Shepherd retract his email was management action. Ms Reese's evidence is that
 she acted on HR's advice and read the email as an accusation [14]. The hours he asked for were stated to the
