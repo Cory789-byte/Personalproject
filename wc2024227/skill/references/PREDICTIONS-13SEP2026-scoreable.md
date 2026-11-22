@@ -3320,3 +3320,29 @@ The 20 Jan appearance deadline, and the cost of briefing counsel for a full day,
 - Silence through 15 Jan: the conference becomes the venue.
 
 **Score on:** the next email from the Regulator.
+
+**E46 addendum · 22 Nov 2026 (Cory): are they weighing a global settlement, or just delaying?**
+
+- **Checked.** Gmail to 22 Nov: nothing from the Regulator, MSH Legal, MSH HR or WorkCover about resolution, and no
+  "without prejudice" approach. Two "Declined Payment" notices from Together (late Oct and 11 Nov) are unread.
+- **Why a global deal would attract the State.** A bare concession is its dearest exit: acceptance opens the damages
+  gate (s 237, notice of assessment) on an admitted record, and leaves the 2026 employment claims untouched. A deed
+  under which the Appellant discontinues leaves the review decision standing, with no accepted claim and no reasons.
+- **Why it is not shown.** Nothing in writing. The Regulator cannot deliver employment terms, and a s 552A conference
+  has two parties. MSH has made no approach on the employment track since July.
+- **Delay.** It is their method whatever the end is. Hard stops: 4.00 pm Wed 20 Jan 2027 (appearances) and the
+  conference on 21 Jan. Delay does not close the damages claim: Schedule 5 s 2 gives six months after the application
+  is accepted (read from ATT26 today).
+
+| Path | P |
+|---|---|
+| An approach reaching beyond the appeal (employment, damages or a deed) is made before or at the conference | ≈20% |
+| No substantive written response before 5 Jan 2027 | ≈45% |
+| A request to move the conference to 10 Feb 2027 or later | ≈15% |
+
+- **Signals of a global approach.** A sender other than Ms Matheson (MSH Legal or HR, Crown Law, a new senior
+  signatory, WorkCover); "without prejudice"; "all matters", "deed", "release"; a request that MSH attend or that the
+  conference be adjourned "for discussions"; questions about his intentions for work.
+- **Held rules if it comes** (`SETTLEMENT-APPROACH-protocol.md`): acceptance by consent orders, never discontinuance;
+  the appeal first and anything else separately and in writing; no release of the common-law claim; tell the union
+  first; 48 hours on any term.
