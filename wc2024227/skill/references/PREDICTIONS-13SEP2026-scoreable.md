@@ -3279,3 +3279,44 @@ names are not to be used).
 | Next email does not oppose leave, with time sought to amend | ≈60% |
 
 **Falsifier for the concession read:** an application under s 556, or a request for time to serve further outlines.
+
+### E46 · Sunday 22 November 2026: no response 16 days after R54; Van Blanken read; the route predicted
+
+**Verified.**
+- Nothing from the Regulator or the Registry since 6 Nov (R54). Gmail checked 21 Nov. Counsel's week was 9–13 Nov.
+- Van Blanken v WCR [2026] QIRC 283 (Dwyer IC, 7 Sep 2026), with Ms Matheson instructing counsel:
+  - the Regulator abandoned s 32(1) at the hearing ([34]);
+  - it lost on s 32(5): an operational decision is not management action ([39]–[40]);
+  - the GP's note was decisive ([26], [28]);
+  - the lay opinion evidence "added little to nothing" ([3]).
+- Notice of Listing: appearances to be confirmed in writing by 4.00 pm Wed 20 Jan 2027, for the conference on Thu
+  21 Jan.
+
+**Read.** After the meeting with counsel, the formula was not restated. A plain "maintain" is quick to send, so the
+silence fits a changed position going through approval. Facing Dwyer IC at the conference means answering ¶27, s 32(1)
+and the absence of evidence in person, four months after Van Blanken, before the Member who wrote it.
+
+| Path | P |
+|---|---|
+| Concession by consent orders before 21 Jan; conference vacated | ≈50% |
+| Concession at or just after the conference (a "review of position" following it) | ≈20% |
+| Fight on causation: s 556 examination, ¶27 particularised, further outlines | ≈25% |
+| Remittal proposal or other | ≈5% |
+
+**Concession either way: ≈70%**, up from 55–60% in E45. The rise rests on Van Blanken and the formula not being
+restated after counsel.
+
+**Timing, if they concede before the conference.** First substantive email by Fri 18 Dec ≈55%, or 5–15 Jan ≈45%.
+The 20 Jan appearance deadline, and the cost of briefing counsel for a full day, force the decision before then.
+
+**Likely form.**
+- "has reviewed its position", with draft consent orders: appeal allowed; RD 69983 set aside; application accepted
+  (s 558(1)(c)).
+- Costs left silent, or each party to bear its own; possibly "without admission".
+- It may be preceded by admitting facts 228–231 and consenting to leave (E45 ≈75% / ≈60%, still open).
+
+**Falsifiers.**
+- A s 556 application, an amended SOFC particularising ¶27, or a request to add witnesses or outlines: a fight.
+- Silence through 15 Jan: the conference becomes the venue.
+
+**Score on:** the next email from the Regulator.
