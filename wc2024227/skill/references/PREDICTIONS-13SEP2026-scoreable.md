@@ -3346,3 +3346,58 @@ The 20 Jan appearance deadline, and the cost of briefing counsel for a full day,
 - **Held rules if it comes** (`SETTLEMENT-APPROACH-protocol.md`): acceptance by consent orders, never discontinuance;
   the appeal first and anything else separately and in writing; no release of the common-law claim; tell the union
   first; 48 hours on any term.
+
+### E47 · Tuesday 24 November 2026: still no reply; E46 revised down (five-lens workflow with two refuters)
+
+**Verified.** Gmail checked 24 Nov: nothing from the Regulator, the Registry, MSH or WorkCover since R54 (6 Nov). That
+is 18 calendar days after R54 and 7 business days after the counsel week ended (13 Nov). The ledger has no Regulator
+row after R54, and R49 is still open.
+
+**Corrections to E46.**
+- "A plain no is quick, so silence suggests a change" is **refuted by the ledger**. Replies restating "position
+  remains" (R04, R12, R47) took 11–15 calendar days, 9–11 business days, each timed to a window or deadline.
+- Van Blanken (7 Sep) and the admissions (8 Sep) were not new to the Regulator. Knowing both, it served lay outlines
+  (24 Sep) and restated the s 32(5) formula (30 Oct). Its behaviour after weighing the merits was to keep defending.
+- Track record: forecasts leaning to concession have failed repeatedly (25 Sep read; R34; E41.2–E41.5 on 30 Oct).
+  Discount accordingly.
+- The officer's undated "as soon as possible" ran 8–11 business days on two precedents, both confounded (the bench
+  pressed at the 7 Aug hearing; MSH gated the 24 Sep–12 Oct delay). December load makes silence weaker evidence until
+  about Fri 18 Dec.
+
+**Thesis.** The silence is weak evidence. It is mostly undated drift, or everything being held for the 21 Jan
+conference, which is the Regulator's stated method (R29 "in lieu of ordered in directions"; R47 "topic to discuss at
+the additional conference"). The merits still favour the Appellant. The decision point is the conference or the weeks
+around it, not a letter before Christmas.
+
+| Explanation of the silence | P (range) |
+|---|---|
+| Ordinary drift, or held for the conference (cannot be told apart before a reply) | ≈55–62% |
+| A change of position going through approval | ≈20% (15–30) |
+| A contest being built (s 556, amended ¶27, further outlines) | ≈12–15% |
+| Reply sent but not seen (Hotmail junk is not forwarded; the 6 Nov letter offered a phone call) | ≈3–5% |
+| Wider deal (deed, employment, damages) | ≈4% |
+
+| Outcome | P (range) |
+|---|---|
+| Concession either way | ≈50–55% (40–65) |
+| Concession communicated before 21 Jan | ≈15–25% |
+| Contested or narrowed hearing | ≈30–35% |
+| Nothing substantive in writing before the conference | ≈20–30% |
+| Facts 228–231 admitted in the next reply | ≈55–65% (down from 75%) |
+
+**Timing if the Appellant sends nothing.** First substantive reply by Fri 18 Dec ≈45%; by 4 pm Wed 20 Jan ≈70–80%.
+Undated replies have usually come on a Monday or Tuesday morning; replies to a deadline have come late on the deadline
+day.
+
+**A dated request.** Some reply on or near the date ≈75–85%. Substantive on the three open items ≈45–55%. On time but
+deferred to counsel or the conference ≈35–45% (the 30 Oct pattern).
+
+**Separating signals.**
+- How the 9A is answered: unconditional consent leans to concession. Consent "subject to leave to amend and file
+  further evidence (including expert)" means a contest.
+- "Reviewed its position" or draft orders means concession. "To be addressed at the conference" means held.
+- A new signatory, "without prejudice", or MSH back on the cc line means approval or a wider deal.
+- Any s 556 or examiner request, or a non-party notice to the treating practices, means a contest.
+
+**Housekeeping found.** R51 (the Registry's 3 Nov request that the Appellant confirm his full name and title for
+appearances) is still open.
