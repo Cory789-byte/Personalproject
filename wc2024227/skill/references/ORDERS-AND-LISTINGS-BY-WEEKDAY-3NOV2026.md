@@ -37,3 +37,15 @@ published judgment exists in this matter (checked 3 Nov 2026 on Queensland Judgm
 - **The Commissioner's in-person events have been Fridays** (27 Feb, 13 Mar, 22 May, 7 Aug) with one Tuesday (7 Apr).
 - **Both dates the Commission itself offered for the second conference are Thursdays** (3 Dec, 21 Jan). The November
   dates were the Regulator's. That is a diary pattern, not a signal.
+
+## ⛔ Correction (24 Nov 2026): two attribution errors in this file
+
+- **21 Jan 2027 was counsel's date, not one the Commission offered.** The Regulator proposed 21 Jan (all day) and
+  10 Feb (PM) from counsel's diary (R45, R46). The Commission chose between the two. Of the two Thursdays, only 3 Dec
+  came from the Commission's own diary (R43).
+- **"Full day" is not on the Notice.** The Notice of Listing says only "10:00 AM", in the same form as the 7 May 2026
+  mention notice. "All day" was counsel's availability. The Commission's own offer on 22 Oct was an afternoon only,
+  and that was forced by its diary, so it shows nothing about duration either.
+- The r 41 direction to attend, the costs warning, the attendee names and the 4 pm 20 Jan deadline are Registry
+  template wording.
+- None of these acts carries merits information.

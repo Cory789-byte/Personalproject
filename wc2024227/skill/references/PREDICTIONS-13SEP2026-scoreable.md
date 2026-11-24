@@ -3401,3 +3401,27 @@ deferred to counsel or the conference ≈35–45% (the 30 Oct pattern).
 
 **Housekeeping found.** R51 (the Registry's 3 Nov request that the Appellant confirm his full name and title for
 appearances) is still open.
+
+**E47 addendum · 24 Nov 2026: the Commission's and Registry's own acts, examined as signals (dedicated lens plus
+refuter).**
+
+| Act | Whose choice | Signal |
+|---|---|---|
+| November dates lost (R43) | The Commission's diary | About four weeks of slippage. Not the Regulator's |
+| Only 3 Dec PM in 2026 | The Commission's diary | Last slot offered; routine |
+| 2027 dates, 21 Jan "all day" / 10 Feb PM (R45, R46) | Counsel's diary | The Regulator chose to keep the same counsel (s 552B: it could have come through the officer). With the closedown, about seven weeks. A shared delay |
+| 21 Jan over 10 Feb | The Commission, from counsel's two dates | Default (earliest joint date); weak. The 10 Feb diary is unknown |
+| "Full day" | Not shown | The Notice says only "10:00 AM". E44 and the weekday file were wrong (corrected) |
+| No directions on R44 | The Commission | Weak. The conference route was the Appellant's 1 Oct election (direction 1: items 2–6 to be dealt with at the conference; leave "at or before it"), and R44 was conditional on 30 Oct resolving matters |
+| r 41 attendance, costs warning, the 20 Jan deadline | Registry template | None. Forces names, not positions |
+
+**Net.** E47 stands unchanged.
+- The refuter rejected the lens's proposed cuts: they rested on a "conference-first" pattern that the Appellant's own
+  1 Oct election explains.
+- The Regulator's stated method is mixed. R45 hoped to resolve "before the conference", and R54 gave a written
+  undertaking after counsel, so the silence is not made "less telling" by the listing.
+- New: nothing from the Commission before 21 Jan unless a party asks (≤5%). Consent orders could still be made on the
+  papers in December if filed. Moving the conference to 10 Feb or later stays about 10–15%, and whether it would be
+  allowed is weakly evidenced.
+- The earlier reading that the Commission set 21 Jan as a deliberate backstop is consistent with the record but not
+  shown by it. Choosing the earliest joint date is the default.
