@@ -3679,3 +3679,19 @@ the Regulator then decides what to do.
 | … to concede in whole, or to narrow | ≈30% | ≈25% |
 | Concession communicated before 21 Jan | ≈15–18% | ≈12–15% |
 | Concession either way | ≈55% | ≈55% |
+
+**E49 addendum 6 · 30 Nov 2026: conditional on counsel having already given substantive advice (Cory's assumption).**
+- The assumption removes "counsel has not finished". Three things counsel could have told her remain.
+
+| What counsel told her | Fit with R56 | P, given the assumption |
+|---|---|---|
+| A. "Defend. Here are the three answers." She has them and only needs to send them | Poor. She would write "I will respond", as on 20 Oct. She wrote "I hope to have a response to you" | ≈20% |
+| B. "Defend. I will settle the response and get it to you." | Good for para 1 (the timing is counsel's). Para 2's "would" is explained by the requests being 16 minutes old: counsel has not seen them | ≈35% |
+| C. "This needs a decision by the Regulator; my advice is to narrow or to concede." | Good for both paragraphs: the timing depends on the decision-maker, and the later steps are conditional on the decision | ≈45% |
+
+- Within C (addendum 4): narrow ≈45%, concede in whole ≈40%, examination or expert ≈10%, other ≈5%. So, given the
+  assumption: concede in whole recommended ≈18%; narrow ≈20%.
+- **Unconditional figures are unchanged** (addendum 5: a decision above the officer ≈35–40%). The ≈45% holds only if
+  counsel's advice was complete by 4:43 pm on 27 Nov.
+- **What separates B from C this week.** A plain numbered answer by Fri 4 Dec in "The Respondent …" voice: B. A holding
+  line, a slip past her leave, a new signatory, or item 3 held back: C.
