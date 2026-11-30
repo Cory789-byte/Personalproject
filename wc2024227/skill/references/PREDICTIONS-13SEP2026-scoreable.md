@@ -3927,3 +3927,39 @@ who decided Van Blanken; (6) so decide now whether to continue.
 | Claim ends accepted | ≈90% | ≈86% |
 
 - Hard stop: appearances in writing by 4.00 pm Wed 20 Jan 2027. A concession that avoids the room shows before then.
+
+**E51 addendum 4 · Tue 1 Dec 2026, about 2 am AEST (Cory): the counsel contract of 13 October.**
+
+**His information (ledger E15; not seen by me; no document held).** OIR's contract disclosure shows a contract awarded
+to Ms Lisa Willson, the Regulator's panel counsel in this appeal, for about $15,000 on 13 Oct 2026.
+- ⚠ The disclosure does not name a matter. She has other OIR work (paid $18,298.60 on 15 Jan 2025, before this brief).
+- The date fits this file: 12 Oct, the Regulator agreed to the second conference (R29), counsel "on leave overseas and
+  not contactable until 22 October"; 13 Oct, 12:26 pm, the Registry for Dwyer IC instructed it to obtain counsel's
+  availability (R33).
+- ⛔ Prediction only. Never in correspondence. No inference about counsel personally: briefing panel counsel is ordinary.
+
+**Checked.** Brisbane time is Tue 1 Dec. Gmail after 28 Nov: nothing. Monday of her "early next week" has passed.
+
+**Reading, if the entry is this matter.**
+1. On 13 Oct the Regulator answered the 1 Oct package by funding counsel. In October the instruction was defend.
+2. At an estimated $3,000–4,500 a day, $15,000 is about four days: review, advice and one conference. It is not a
+   hearing budget.
+3. The advice it paid for has had seven weeks, three of them since counsel could be consulted in detail (9 Nov). It
+   exists. "Counsel has not yet given her view" falls from ≈20% to ≈8%.
+4. The advice was not "admit and go to the conference": that is inside the budget and inside the officer's
+   instructions, and would have been sent.
+5. Every route that fights on needs new money (a hearing brief is a second, larger contract; an examination more).
+   Conceding needs a signature. Attending the conference is already paid for. So the decision above the officer is:
+   sign a concession, or approve a second spend.
+
+| On my weights | Addendum 3 | Now |
+|---|---|---|
+| The answer is above the officer | ≈58% | ≈70% |
+| Counsel has not yet given her view | ≈20% | ≈8% |
+| Concession before 21 Jan | ≈34% | ≈36% |
+| Concession in total | ≈63% | ≈66% |
+| Claim ends accepted | ≈86% | ≈87% |
+
+- On his premise (above the officer = 100%): ≈45% before 21 Jan; ≈74% in total.
+- **New tell.** A second contract to the same counsel over $10,000 in later disclosures would be a hearing brief.
+  None would mean no hearing was funded. Published with a lag and not tied to a matter, so weak; prediction only.
