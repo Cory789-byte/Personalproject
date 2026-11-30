@@ -227,3 +227,28 @@ Effect of his email on her answer. Counsel now sees the 27 Nov email before the 
 - A further notice to admit now. The audit said the pay dates belong in an r 49 notice. Disclosure-law and next-steps said not before the conference. Resolved: not before the conference. A third notice while Counsel is still answering facts 228-231 may slow that answer and add nothing the documents do not already prove.
 - Not resolved: which part of the UCPR s 553 of the WCRA brings in. Disclosure-law doubts the repo's note. No copy of the UCPR is in the repo and I could not check it. Nothing in this plan depends on it; do not cite it until the contents page has been read.
 - What I checked on the page for this synthesis: /home/user/Personalproject/wc2024227/index/COMMS_SIGNAL_LEDGER.tsv (R37-R58); the 27 Nov, 6 Nov and 30 Oct emails in /home/user/Personalproject/wc2024227/documents/correspondence-2026/; item 5 of the 19 Oct letter in /home/user/Personalproject/wc2024227/documents/sent-2026-10-19/; the flagged passages of the 30-page 9A in /home/user/Personalproject/wc2024227/documents/sent-2026-10-01/; facts 21, 105-108, 134, 185-190, 203 and 228-231 in /home/user/Personalproject/wc2024227/documents/regulator-response-2026-09-08/SERVED_303_facts_and_verdicts.json; and, through /home/user/Personalproject/wc2024227/index/FULLTEXT.txt, the 4:12 pm references, 'which I did' in his served outline, Ms Reese's July 2025 correction, his 7:09 pm reply, Payroll's 3 May 2024 and 11 July 2025 emails, and the 28 May 2024 form. Everything else is taken from the six analyses as given. I did not check any mailbox or use the web.
+
+## 9. Addition to the change list (30 Nov 2026): the Respondent's pleaded fatigue answer beside the letter
+
+Cory asked how the Chief Executive's letter looks against the Respondent's defence, and whether the 9A puts the two
+together. Checked against the 9A as sent and the statement of facts and contentions of 13 May 2026.
+
+**Already side by side in the 9A (stated, not characterised):**
+
+| The Respondent's position | The employer's own document | 9A |
+|---|---|---|
+| ¶27: any management action was "reasonable management action taken in a reasonable way" [¶ 238] | Letter: fatigue documents "do not exist"; assessment "occurred after 30 June 2024"; complaints "managed solely via email or verbally"; "no 'consequential' changes" [¶¶ 263–267] | Part C paras 2 and 10; pp 12, 21–22 |
+| 18 Feb 2026 admission: the employer's "Fatigue Risk Management Policy" and the Award require a 10-hour break [¶ 285] | Letter: the training "only applies to health practitioners and clinical assistants"; Switchboard staff are "non-clinical" [¶ 263] | pp 17, 21 |
+| 18 Feb 2026: "there was a procedure in place" for accurate contact details [¶¶ 290–291] | The procedure itself: access removed for everyone [¶ 40]; letter: "no 'consequential' changes" [¶ 266] | pp 6, 7, 12 |
+| ¶22(a): the seven-hour break was "human error and not intentional or repeated" [¶ 226] | Ms Reese, 10 May 2024: "a few rostering errors made by Chloe with regards to Cory's line in past rosters" [¶ 220] | pp 12, 21, 22 |
+| 18 Feb 2026: "the roster was equitable" [¶ 299] | Consultation Paper, Nov 2024: the new roster "is intended to introduce a more equitable roster" [¶ 171] | pp 22–23 |
+| ¶20(c): pay errors "remedied in a timely manner" [¶ 207] | Payroll's own dates: 5 June 2024 and 2 July 2025 | p 15 |
+
+**Not yet in the 9A or the notice to admit** (optional addition; his call; no new allegation, because both are
+quotations from the Respondent's own filed statement):
+- ¶22(d): "says there is a leave fatigue policy but says the contents of this document and the … Award … define the
+  operative circumstances of the leave and payments".
+- ¶23: "says there was no breach of any mandate".
+- Place both at p 22, before the letter's statements. ⚠ Keep them distinct: ¶22(d) is about a fatigue *leave* policy;
+  the letter is about the fatigue *risk management* system (records, training, assessment). It is a juxtaposition, not
+  a flat contradiction. Do not call it one.
