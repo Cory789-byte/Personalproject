@@ -3695,3 +3695,31 @@ the Regulator then decides what to do.
   counsel's advice was complete by 4:43 pm on 27 Nov.
 - **What separates B from C this week.** A plain numbered answer by Fri 4 Dec in "The Respondent …" voice: B. A holding
   line, a slip past her leave, a new signatory, or item 3 held back: C.
+
+**E49 addendum 7 · 30 Nov 2026: "narrow in my matter is no good to them" (Cory).**
+- **Why narrowing is weak here.**
+  - It is the review decision's own reasoning run again. The review found three causative factors, treated two as
+    reasonable management action and one (the roster) as unreasonable [¶ 260], and excluded by counting "two out of
+    the three". Langerak [86] and Mahaffey [57] require the injury as a whole to be weighed, not factors counted.
+  - Every point given up to narrow (s 32(1); the roster) becomes a non-excluded cause on the Appellant's side of the
+    weighing.
+  - What is left rests on the 13–15 May 2024 exchange: one witness on reasonableness, no medical evidence of the
+    Respondent's own, and first-presentation notes that name pay and roster.
+- **Why it is still not zero.**
+  - It is what this team did in Van Blanken: gave up s 32(1), ran s 32(5), and lost with costs (7 Sep 2026).
+  - It keeps one real hook: the GP referral of 16 May 2024, the day after the request to retract (9A para 1.3).
+  - The onus stays on the Appellant.
+
+| Within C (a decision by the Regulator is needed) | Now | Before |
+|---|---|---|
+| Concede in whole | ≈45% | ≈40% |
+| Narrow | ≈35% | ≈45% |
+| Examination or expert | ≈12% | ≈10% |
+| Other | ≈8% | ≈5% |
+
+- Given Cory's assumption that counsel has advised (C ≈45%): concede in whole recommended ≈20%; narrow ≈16%.
+- Without that assumption (C ≈35–40%): concede in whole recommended ≈17%.
+- Overall concession either way stays ≈55%.
+- **If they narrow, the signals are:** "does not contest that the Appellant sustained an injury" or "the issue is
+  confined to s 32(5)(a)"; an amended statement built around 13–15 May 2024. A hearing confined that way is the
+  Appellant's strongest ground (admitted facts, the roster, pay, and the treating doctors).
