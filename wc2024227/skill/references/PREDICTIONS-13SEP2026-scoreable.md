@@ -3624,3 +3624,28 @@ the Regulator then decides what to do.
 | If it does: other | ≈5% |
 | So: a recommendation to concede in whole is now with the Regulator | ≈9% |
 | So: a recommendation to concede in whole or to narrow is now with the Regulator | ≈20% |
+
+**E49 addendum 4 · 30 Nov 2026: the examination branch re-weighted (Cory: a report two years on "would do little";
+"don't assume this").**
+- **Why the branch was over-weighted.**
+  - The Respondent has held his treating records since July 2025 and sought no examination.
+  - Its expert deadline passed on 30 Sep 2026 with no expert.
+  - Its own review accepted the medical evidence [¶¶ 261–262].
+  - An examiner in 2027 cannot change what the treating doctors recorded on 28 June and 1 July 2024.
+  - Van Blanken at [26], [28]: the contemporaneous GP note fixed the stressor.
+- **Residual.** s 556 remains available at any time, and it is the Respondent's only tool on causation. Its value
+  depends on how firm the treating doctors are (Carr [2023] ICQ 1, ground 2).
+
+| Estimate | Now | Before |
+|---|---|---|
+| A s 556 request or an expert signalled by 21 Jan | ≈5% | ≈10% (E48) |
+| A contested hearing that includes a Regulator medical report | ≈5–8% | E45 priced the s 556 route at ≈30% |
+| If the advice went up the line (≈30%): narrow | ≈45% | ≈35% |
+| … concede in whole | ≈40% | ≈30% |
+| … examination or expert | ≈10% | ≈30% |
+| … other | ≈5% | ≈5% |
+| So: a recommendation to concede in whole is with the Regulator now | ≈12% | ≈9% |
+| So: concede in whole, or narrow | ≈25% | ≈20% |
+
+- **Unchanged:** concession either way ≈55%; contested or narrowed hearing ≈30–35%. If there is a fight, it is on the
+  existing record: cross-examination of the treating doctors, 13–15 May 2024, and ¶27.
