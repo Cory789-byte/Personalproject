@@ -129,7 +129,7 @@ Effect of his email on her answer. Counsel now sees the 27 Nov email before the 
 
 | Priority | Where (1 Oct version) | Change |
 |---|---|---|
-| 1 Must fix (law) | p 29, Part C para 7 | Stop citing Carr v WCR [2022] QIRC 59, which the 11-12 Oct citation review records as set aside on appeal. Cite Langerak [2020] ICQ 2 at [86] directly for the 'injury, not any one stressor' question, and move the 'weighing' sentence onto Mahaffey [2016] ICQ 10 at [57]. Read Langerak [86] itself first; no copy is in the repo. |
+| 1 Must fix (law) | p 29, Part C para 7 | The page cites Carr v WCR [2022] QIRC 59 at [60] 'as applied in'. That is the first-instance decision, which the 11-12 Oct citation review records as set aside on appeal. **Cory, 30 Nov 2026: he relies on Carr for the appeal and what it found. So re-point the citation to the appeal; do not drop Carr (see §10).** Cite Langerak [2020] ICQ 2 at [86] directly for the 'injury, not any one stressor' question, and keep the 'weighing' sentence on Mahaffey [2016] ICQ 10 at [57]. Read Langerak [86] itself first; no copy is in the repo. |
 | 1 Must fix (wrong on the record) | p 19, Stressor 3(b), codes on the shift of 18 March 2024 | The register has eleven entries that day, six with times between 06:00 and 14:00: 8:48 Code Grey; 9:20 MET call; 11:31 MET call; 11:32 its cancellation; 11:35 and 13:09 Neonatal MET calls. That is two MET calls, not three. The 14:38 MET call and the four later entries came after the shift ended; say so and say they are not relied on. This matches facts 229-230 and his served outline. |
 | 1 Must fix (wrong on the record) | p 20, Stressor 3(c), last sentence (Ward 3DR bed 11 across 18 and 19 March) | Delete. 14:38 was after his shift and 19 March was his sick-leave day, so it shows nothing about his load. Following one bed across two days also sits against his rule on patient outcomes. |
 | 1 Must fix (wrong on the record) | p 6 (emergency codes paragraph), p 19 (17 March), p 20 (19 March) | 'Codes' becomes 'entries' (eight, eleven and sixteen). 'The same patient' becomes 'the same bed' (Ward 2H bed 7; Ward 2I bed 20). The register lists wards and beds, not patients. |
@@ -252,3 +252,44 @@ quotations from the Respondent's own filed statement):
 - Place both at p 22, before the letter's statements. ⚠ Keep them distinct: ¶22(d) is about a fatigue *leave* policy;
   the letter is about the fatigue *risk management* system (records, training, assessment). It is a juxtaposition, not
   a flat contradiction. Do not call it one.
+
+## 10. Addition to the change list (30 Nov 2026, later): Carr on appeal, and the merged calendar
+
+Cory's words: "i use carr for when the appeal went to them and the finding", and "the dates show all of the issues
+colliding together".
+
+**Carr.** The 9A cites Carr once (p 29, C 7), and the citation is to the 2022 first-instance decision. What he relies
+on is the appeal: *Workers' Compensation Regulator v Carr* [2023] ICQ 1 (Merrell DP, 10 Jan 2023), grounds as recorded
+at H1 of `CITATION-REVIEW-1OCT2026-PACKAGE.md`. Proposed replacement for the first two sentences of C 7. His call.
+⚠ Read Langerak [86] and the Carr appeal in the PDF before filing; in the appeal only [85] is a verified pinpoint.
+
+> Workers' Compensation Regulator v Langerak [2020] ICQ 2 at [86] states that the ultimate question under section
+> 32(5)(a) is whether the injury, not any one stressor, arose out of or in the course of reasonable management action
+> taken in a reasonable way. In Workers' Compensation Regulator v Carr [2023] ICQ 1 the Industrial Court set aside a
+> decision of the Commission because it was decided on a contention that had not been pleaded, because no evidence
+> linked the stressor found to the injury, and because the reasons did not show how the unreasonable management action
+> was weighed against the reasonable. The Appellant's case is pleaded to meet each of those requirements: the causal
+> particulars are listed in Part B.2 and the questions in Part D; the treating records relied on for each stressor are
+> identified at the end of that stressor; and the matters to be weighed are collected in Parts B.4 and B.5.
+
+| Carr appeal ground | Where the 9A meets it |
+|---|---|
+| 1. Decided on a contention never pleaded (Langerak [72]-[75]) | Part B.2 causal table (pp 3-5); Part D (p 29); C 10 on the Respondent's paragraph 27 |
+| 2. No evidence linking the stressor to the injury | "The medical link" paragraphs at the end of each stressor (pp 12, 16, 23) |
+| 3. Reasons did not show the weighing (Mahaffey [57] quoted at [85]) | C 7 (p 29) with B.4 (pp 24-26) and B.5 (pp 26-27) |
+
+**The merged calendar.** Every date is in the 9A, but B.4 is ordered by interval and the stressors are pleaded one
+after another. The dates of different stressors are put together in only three places: p 12 ("overlap with the other
+themes"), p 15 (the enquiry of 8 April "was also the fatigue enquiry") and B.4. Days in 2024 with entries under more
+than one stressor: 8 Apr (2(g), 3(d)); 1 May (2(g), 3(d), 3(f)); 3 May (1(h), 2(h)); 10 May (2(i), 3(g)); 13 May (1(i),
+1(j), 2(i)); 20 May (1(k), 2(k), 3(h)); 21 May (1(l), 2(l)). In each of the seven weeks from 8 April to 26 May there
+are entries under at least two stressors. Optional addition, his call: a one-table calendar by date across the three
+stressors, placed with B.4.
+
+⚠ Use the calendar for how the injury arose (Langerak [86]; the "time" limb of Delaney at C 6). Do not use it to merge
+everything into one course of management action: Stressor 1 stays pleaded as conditions and each stressor stays
+pleaded on its own. 2(k), 3(g) and 3(h) are the employer's records, not things he saw at the time.
+
+**Correction to my own answer of 30 Nov.** I said the medical link was "not from the page". The 9A does carry it, by
+treating record, at the end of each stressor (pp 12, 16, 23). What remains for the hearing is the doctors confirming
+it orally.
