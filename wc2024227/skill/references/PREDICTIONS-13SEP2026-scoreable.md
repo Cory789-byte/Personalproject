@@ -3649,3 +3649,33 @@ the Regulator then decides what to do.
 
 - **Unchanged:** concession either way ≈55%; contested or narrowed hearing ≈30–35%. If there is a fight, it is on the
   existing record: cross-examination of the treating doctors, 13–15 May 2024, and ¶27.
+
+**E49 addendum 5 · 30 Nov 2026: "would", not "will" (Cory's point; checked against her own usage).**
+- R56 para 2: "I **would** again need conduct some investigations and speak with Counsel."
+- **Her habit on this file** (every instance in her emails held in the repo):
+  - 20 Oct: "I **will** review your letter … and respond by Friday 30 October".
+  - 23 Oct: "Should these dates be suitable, I **will again** email the Commission". Conditional, and still "will".
+  - 6 Nov: "I **will** have a response to you".
+  - 20 Mar: "I **will** disclose them to you".
+  - 20 Mar: "should there be documents you want directly from your employer … you **would need** to complete" a Form 29.
+    Her one other "would need", and it is tied to an express condition.
+- **So** "would again need" states a requirement that applies only if something else happens. It is not a plan.
+- ⛔ **Correction to E49 cue 6.** I counted this sentence as "further routine evidence work is planned weeks ahead" and
+  as pointing to a continuing defence. It does not say that. The cue is withdrawn.
+- **A second pattern.** When the act is hers she writes "respond" (20 Oct). When it comes from someone else she writes
+  "have a response to you" (6 Nov, 27 Nov) and "get a response … to you" (27 Nov).
+- **R56 as a whole** is the most hedged email she has sent: "hope", "would", "try my best", "as soon as possible". The
+  only firm verb is about her effort. The next steps are not hers to decide.
+- **What the unstated condition is** cannot be read from the word:
+  - (a) whether counsel has her answer the new requests at all; or
+  - (b) whether the matter is still running when the step falls due.
+
+| Estimate | Now | Before |
+|---|---|---|
+| Answer in hand, being written up | ≈25% | ≈45% |
+| Still being settled with counsel | ≈35% | ≈30% |
+| A decision above the carriage officer is needed (all evidence) | ≈35–40% | ≈30% |
+| A recommendation to concede in whole is with the Regulator now | ≈15% | ≈12% |
+| … to concede in whole, or to narrow | ≈30% | ≈25% |
+| Concession communicated before 21 Jan | ≈15–18% | ≈12–15% |
+| Concession either way | ≈55% | ≈55% |
