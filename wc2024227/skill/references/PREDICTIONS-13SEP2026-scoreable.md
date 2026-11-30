@@ -3463,3 +3463,20 @@ refuter).**
 
 **Full assessment, request table, 9A change list and plan:**
 `THE-27NOV-EMAIL-her-reply-and-the-completed-9A-30NOV2026.md`.
+
+**E48 addendum · 30 Nov 2026: reported change of line manager (ledger E14; unverified).**
+- Cory was told, second-hand, that about 16 Nov Ms Taylor was moved to another hospital after a meeting and that her
+  position is advertised. Not verified: no public vacancy found (SmartJobs readable; Metro South page and SEEK not).
+- Dated events around it: 4 Nov, her last email to him (E13); 6 Nov, counsel to be consulted 9–13 Nov (R54); about
+  16 Nov, the reported move; 23–27 Nov, counsel consulted (R56).
+- No reason is known. Do not infer one, and never state one. Forecasts are not moved on this.
+- **Watch.**
+  - Whether the vacancy is an internal expression of interest or temporary backfill (a secondment) or a permanent
+    advertisement.
+  - Who signs the next Metro South email.
+  - Whether Ms Taylor stays on the Regulator's witness list.
+  - Whether the Regulator's answer mentions witnesses.
+- **Employment track.** The RFMI of 31 Jul 2026 asked (Q3) about return "under the existing reporting arrangements,
+  reporting to the current line manager" and (Q4) for any adjustment. If the line manager has changed, that question is
+  overtaken. A neutral one-line question to HR and Injury Management on who his line manager now is would put the fact
+  on the record in the employer's own words.
