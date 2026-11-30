@@ -3826,3 +3826,40 @@ concede in whole, on the lower figure for that decision). It left out:
 | "Reviewed its position", draft orders, "without prejudice", or a new signatory | settled | settled |
 
 **Score on:** the next email from the Regulator, or 4 pm Fri 4 Dec 2026, whichever is first.
+
+**E51 addendum 1 · 30 Nov 2026 (Cory): what a standing "defend" instruction would have produced.**
+
+His point: if the instruction still stood as defend, counsel could settle the answer with the officer at once: accept
+the facts and go to the conference.
+
+**The model is the Regulator's own email of 30 Oct (R47), written with counsel on leave.**
+- It answered six points on the date set, in "the Respondent" voice, and restated its paragraph 27 (item 6).
+- It parked s 32 and leave for the 9A: "an appropriate topic to discuss at the additional conference" (items 4, 5).
+- It left exactly two blanks for counsel: facts 228–231 and Tab 24, "consult with Counsel and advise in due course".
+- 19 Oct (R36): counsel offered 2, 5 and 6 Nov for the conference, before any detailed consultation.
+- 23 Oct (R45): "I hope we can continue communicating any points of issue in the hopes that most, if not all, can be
+  resolved before the conference."
+
+**So under a standing "defend":** one conversation with counsel fills the two blanks (admit or not), the 30 Oct line on
+leave is repeated or replaced by "no objection, subject to an amended response", and the officer sends it the same
+day. That is what 6 Nov (R54) promised: "a response to you as soon as possible following that discussion".
+
+**What happened:** counsel was in communication during 23–27 Nov (R56). Neither blank was filled. All three items are
+still held together, including the two that do not depend on the 9A. 30 Oct to 30 Nov is 31 days for the two blanks.
+
+**Accepted.** The October script (defend as filed, admit what is undeniable, take the rest to the conference) is no
+longer what is operating. A plain defend answer would have been sent. ≈5%.
+
+**Not shown by this.** Which of three things replaced it. A hold on all three items fits each of them:
+
+| What replaced the October script | P |
+|---|---|
+| Counsel's view has been given and needs a decision above the officer | ≈50% |
+| Counsel has frozen further admissions and has not yet given her view | ≈25% |
+| A harder defence is being settled (objections, amended statement, r 49(3)) | ≈12% |
+| Plain defend, answer simply late | ≈5% |
+| Other (waiting on MSH for Tab 24; a wider approach) | ≈8% |
+
+- A decision above the officer still has to be "concede", and be approved: ≈50% of that branch.
+- Revised: concession before 21 Jan ≈32% (was ≈28%); concession in total ≈60% (was ≈58%); claim ends accepted ≈85%.
+- The test in E51 stands (what arrives by 4 pm Fri 4 Dec).
