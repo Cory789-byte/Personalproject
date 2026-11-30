@@ -3508,3 +3508,40 @@ refuter).**
   - Nothing about the reasons goes on paper, to anyone.
   - It is not evidence of 2023–24 and is never put to her in cross-examination; her credit is tested on her own emails.
   - No written discussion of it with colleagues. Two of them are his witnesses.
+
+### E49 · Monday 30 November 2026: what counsel was doing, read from the wording alone
+
+**Question (Cory).** Was the counsel discussion "defend, and here is the answer", or "take it to the Regulator and seek
+instructions"?
+
+**Cues, quoted.**
+1. 6 Nov: "I plan on speaking with our Counsel next week … and I will have a response to you as soon as possible
+   following that discussion." Her own model is discussion, then response. No instruction step.
+2. 30 Oct: "The Respondents Counsel will decide during the hearing, whether or not to object"; "the Respondent will
+   consult with Counsel and advise". On this file counsel decides tactical positions and the officer passes them on.
+3. 27 Nov: "in relation to your email request of 6 November 2026" (on 6 Nov: "in relation to this matter"). The exchange
+   is described as about answering the request.
+4. 27 Nov: "I have been in communication with my Counsel this week", not "Counsel has advised". An exchange still running.
+5. 27 Nov: "I hope to have a response to you early next week" (6 Nov: "I will have"). Softer, but a window of days. The
+   new requests, which do depend on others, get no window: "as soon as possible".
+6. 27 Nov: "I would again need conduct some investigations and speak with Counsel". Two steps in her process (facts
+   from the employer, then counsel), no third. Further routine evidence work is planned weeks ahead.
+7. Voice: 27 Nov is all "I"; position emails use "The Respondent …". No alternate contact for 7–11 Dec.
+8. Never used on this file: "instructions", "considering its position", "review". Absence is weak evidence only.
+9. 16 Jul, standing undertaking: "Should our position change at any point, we will advise you as soon as possible."
+   Not invoked since.
+
+| Scenario | P |
+|---|---|
+| Defend, answer in hand and being written up | ≈45% |
+| Defend, answer still being settled with counsel | ≈30% |
+| To the Regulator for a decision: routine sign-off | ≈12% |
+| To the Regulator for a decision: a real review of position | ≈8% |
+| Other | ≈5% |
+
+**Correction.** Earlier on 30 Nov I said it was "more likely than not" that the whole case was in front of the Regulator on
+counsel's advice. That rested on the nature of item 3, not on the wording. On the wording it is about one in five.
+
+**Tests in the reply.** "The Respondent …" voice with all three items answered: defend and answer. "Counsel is still
+considering" on the 9A: still being settled. "Seeking instructions", "considering its position", a new signatory, or
+silence past her leave with a holding line: it went up the line.
