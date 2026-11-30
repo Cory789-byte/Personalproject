@@ -3425,3 +3425,41 @@ refuter).**
   allowed is weakly evidenced.
 - The earlier reading that the Commission set 21 Jan as a deliberate backstop is consistent with the record but not
   shown by it. Choosing the earliest joint date is the default.
+
+### E48 · Monday 30 November 2026: R55 (Cory's 27 Nov requests) and R56 (reply in 16 minutes)
+
+**Verified.**
+- R55, Fri 27 Nov 4:27 pm: an update sought on facts 228–231, Tab 24 and the 9A, with no date. New requests added: the
+  HR advice (who, when, records); the removal of the 15 May email; Ms Reese's 4:12 pm email; payroll correction dates;
+  any further records, including the 20 May discussion.
+- R56, 4:43 pm: "I have been in communication with my Counsel this week … I hope to have a response to you early next
+  week." The new requests need "some investigations" and Counsel. Leave 7–11 Dec. Formula absent.
+
+**Scoring E47.**
+- "Ordinary drift, or the counsel discussion slipped": **confirmed.** Counsel was consulted in the week of 23–27 Nov,
+  not 9–13 Nov.
+- "Reply sent but not seen": refuted for 6–27 Nov. It is a live risk from now, because one auto-forward bounced.
+- "A dated request gets an on-time reply": not tested. R55 set no date.
+
+**Forecast.**
+
+| Event | P |
+|---|---|
+| Written answer on the three 6 Nov items by 5 pm Wed 2 Dec | ≈45% |
+| … by 5 pm Fri 4 Dec (her last day before leave) | ≈70% |
+| Facts 228–231 all admitted in that answer | ≈45% (some form ≈60%) |
+| The 9A: deferred (to the conference, or "send the completed version first") | ≈40% |
+| The 9A: consent or no opposition, all forms | ≈45% (unconditional ≈7%; on the ordinary term that the Respondent may amend ≈30%; reaching further evidence, an expert or an examination ≈8%) |
+| The 9A: opposed in whole or part | ≈12% |
+| "Reviewed its position", draft orders or a without-prejudice approach in that answer | ≈4% |
+| Any written answer to the 27 Nov requests by Fri 18 Dec / by Wed 20 Jan | ≈30% / ≈60% |
+| The 4:12 pm email produced, or its absence stated, by 21 Jan | ≈55% |
+| Contest signal by 21 Jan (s 556, expert, time for further outlines) | ≈10% |
+| Concession either way (before 21 Jan / at or after the conference) | ≈50% (≈12–15% / ≈37%) |
+| Contested or narrowed hearing; he succeeds if heard | ≈35–37%; ≈75% |
+
+**Effect of R55 itself (reconciled):** a contest being built ≈13% → ≈17%; unconditional consent to the 9A ≈15% →
+≈7–10%; supplementary outlines on 13–15 May 2024 if it runs to a hearing ≈45% → ≈60%. Merits unchanged.
+
+**Full assessment, request table, 9A change list and plan:**
+`THE-27NOV-EMAIL-her-reply-and-the-completed-9A-30NOV2026.md`.
