@@ -4001,3 +4001,50 @@ date. Read by a fetch agent on 1 Dec 2026.
   If it is the 2025 row, addendum 3 stands (≈34%; ≈63%).
 - **Tell.** The Oct–Dec 2026 file, when published (the last two files came out about six weeks after the period
   ended), will show any award to her in that quarter. ⛔ Prediction only. Never in correspondence.
+
+**E51 addendum 6 · Tue 1 Dec 2026 (Cory supplied his source): the 13 Oct 2026 entry is there, with two more 2026 rows.**
+
+**Source.** qld2032.com/contractor/lisa-willson, a third-party aggregator of Queensland contract disclosures, "built
+30 Nov 2026". Values are rounded to $1,000. Its four older rows match the official OIR data to the dollar when
+rounded. Its three 2026 rows are not in the portal's searchable copy (those files are flagged incomplete), so they
+are not verified against the source files. ⛔ Prediction only; never in correspondence; no row names a matter.
+
+| Award date | Value | What had just happened in WC/2024/227 |
+|---|---|---|
+| 28 Mar 2024 | $14K | nothing (before the injury) |
+| 4 Aug 2024 | $23K | nothing (claim with WorkCover) |
+| 15 Jan 2025 | $18K | appeal filed 26 Nov 2024 |
+| 4 Oct 2025 | $19K | 2025 directions vacated 22 Aug 2025 |
+| 26 Jun 2026 | $10K | Feb–Apr three appearances; 13 May amended defence; June disclosure and the Form 29 dispute |
+| 29 Sep 2026 | $23K | 8 Sep admissions; 24 Sep four witness outlines and the witness list |
+| 13 Oct 2026 | $15K | 1 Oct the 30-page 9A and election; 12 Oct conference agreed; 13 Oct counsel's dates called for; counsel overseas |
+
+Total $123,150; the three 2026 rows total $47,988.57.
+
+**Corrections to addendum 5.**
+- Cory was right: the 13 Oct 2026 entry exists. My search of the official portal missed three 2026 rows.
+- "The first full-size block on this file" was wrong. It is the third award of 2026 and comes 14 days after $23K.
+
+**Reading.**
+- Frequency: four awards in the 28 months to Oct 2025; three in the 16 weeks from 26 Jun to 13 Oct 2026, two of them
+  14 days apart. That fits one file becoming active. It is probably, not certainly, this one.
+- 29 Sep, $23K, five days after the outlines: hearing preparation (witness conferences, outlines, the response to
+  303 facts). It equals the largest amount she has had from OIR. In September the Regulator was paying to run a hearing.
+- 13 Oct, $15K, awarded while counsel was overseas: not for work done; a commitment for work to come. The only new
+  matter between 29 Sep and 13 Oct was the 1 Oct package and the conference. It buys counsel's review of the
+  re-pleaded case, her advice on it, and her attendance before Dwyer IC.
+- So the Regulator paid about $23K to build its evidence, received a pleading built on that evidence a week later,
+  and committed about $15K more for counsel to deal with it.
+- About $48K on counsel in 2026 before any hearing is listed. Continuing means at least another block of the
+  September size.
+
+**Effect on the forecast.** Two effects that roughly cancel:
+- Counsel knows the file (three appearances, the defence, the September preparation) and has had the October money
+  for seven weeks. "Counsel has not yet given her view" falls to ≈5%.
+- The same counsel built the September position knowing the admissions and Van Blanken. A reversal by her is less
+  automatic than a fresh reader's would be.
+
+Addendum 4's figures stand: concession before 21 Jan ≈36%; in total ≈66%; claim ends accepted ≈87%. On his premise
+≈45% and ≈74%.
+
+**Tell.** Any further award to the same counsel dated after 13 Oct 2026 would be new money for a contest.
