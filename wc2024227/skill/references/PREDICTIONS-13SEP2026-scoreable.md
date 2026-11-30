@@ -3900,3 +3900,30 @@ who decided Van Blanken; (6) so decide now whether to continue.
 - **On my weights** (E51 addendum 1): ≈32%; ≈60%; ≈85%. Unchanged.
 - Refinement of the E51 test: three plain answers with the defence restated point to a contest; three plain answers
   without it point to "conference first".
+
+**E51 addendum 3 · 30 Nov 2026 (Cory): "they have to face Dwyer at an all day conference on a Thursday".**
+
+- **Fact check.** The Notice says 10:00 am only. "All day" was counsel's availability for 21 Jan (R45), so counsel has
+  the day clear if he keeps them. Thursday is his diary, not a signal (`ORDERS-AND-LISTINGS-BY-WEEKDAY-3NOV2026.md`).
+- **Who faces him.** Counsel in person. The Regulator declined 3 Dec, the Commission's own date, because counsel was
+  unavailable, rather than attend through the officer (s 552B). Counsel is also the person writing the recommendation.
+- **Effect on the routes.** Narrow and full contest both have to be said to him in person: narrow is what he rejected
+  in Van Blanken; full contest means asking for time after sixteen weeks with the 9A. "Conference first, review after"
+  is the one route where facing him is the point (Guide 5.1), and it moves the timing later, not the outcome.
+- E50 carried the conference inference in words but kept the E48–E49 totals. It is priced in here.
+
+| Counsel's recommendation (on his premise) | Addendum 2 | Now |
+|---|---|---|
+| Concede by consent orders | ≈58% | ≈60% |
+| Attend the conference first and review after it | ≈10% | ≈17% |
+| Narrow | ≈18% | ≈13% |
+| Full contest | ≈12% | ≈8% |
+| Other | ≈2% | ≈2% |
+
+| | On his premise | On my weights |
+|---|---|---|
+| Concession before 21 Jan | ≈44% (was ≈42%) | ≈34% (was ≈32%) |
+| Concession in total | ≈72% (was ≈67%) | ≈63% (was ≈60%) |
+| Claim ends accepted | ≈90% | ≈86% |
+
+- Hard stop: appearances in writing by 4.00 pm Wed 20 Jan 2027. A concession that avoids the room shows before then.
