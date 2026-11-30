@@ -636,3 +636,43 @@ on the tape". The second half is wrong. The machine text records:
   established (probably Ms Matheson).
 - The 0% speaking share for Ms Ruttan in `TRANSCRIPT_diarised_prosody.md` is therefore wrong by one line. Both lines
   are merged into Dwyer-labelled segments. Check against the certified transcript before quoting either externally.
+
+## 23. The mention read again beside Van Blanken (30 Nov 2026)
+
+Cory's question: was the bench already seeing his case as the Van Blanken case on 7 August? *Van Blanken v Workers'
+Compensation Regulator* [2026] QIRC 283 was heard by Dwyer IC on 10, 11 and 13 August 2026, the week after the mention,
+and delivered on 7 September. It was found for this repo on 13 November, so no earlier section reads the mention
+against it. Passages checked against the corrected transcript and the `.jsonl` speaker labels; all are long turns.
+
+**Result: he had the frame. He did not yet have this case as a conditions case.**
+
+| Time | What was said at the mention | Van Blanken | Reading |
+|---|---|---|---|
+| 04:07–04:16 | Injury "usually not so much in dispute"; "the real crux" is how events at work "caused that" | Regulator abandoned s 32(1) at the hearing [34] | Same frame |
+| 15:36–15:41 | "if you say something and it's not contradicted … there's a likelihood that it'll be accepted" | Witnesses "added little to nothing"; facts "almost entirely undisputed" [3] | Same frame |
+| 28:28–28:45 | The argument is whether the emails are "correctly categorised by you"; their existence "may not be in dispute" | Facts "largely uncontroversial"; dispute "restricted to a consideration of s 32(5)" [1] | Same frame |
+| 58:26–61:00 | Not "a terrible place, a toxic place"; "focus on the stressors … causative of your injury" | Fixes the date of injury and the one stressor; support complaints "no longer relevant" [52] | Same method |
+| 27:26 | "Managers make decisions without consulting staff … all the time. It's totally legitimate." | An operational decision is not management action [40] | ⚠ On 7 Aug this answered the April label "unassessed unilateral directives" and cut against him. Under Van Blanken a legitimate operational decision is not an exclusion. He did not say that on 7 Aug. |
+| 27:34 | "If you think it's in a patient safety environment you can raise that." | The stressor was a condition of the work (workload) [28], [35] | Door left open, not walked through |
+| 08:42; 29:17–29:46 | Cory: "it's that they happen to me"; then the misdirected-calls chain. Bench: "explain that to me a bit more clearly"; 5.74 s pause; "concerned at the direction" | none | The conditions point was put twice by Cory and not taken up (§6: direction, not subject) |
+| 21:57 | "I miss the point" (of over-long material) | none | His own account of why |
+| 57:13–57:45 | "a broader grievance" about systemic failings; "you may be right about all of that" | none | How he read the April case |
+| 61:00 | "Miss Taylor or whatever her name is" | none | He did not have the detail |
+
+**Why not.** The April pleading headed Stressor 1 "A Hostile Course of Management Conduct, Reprisal, and Suppression of
+Rights". It told him this was a management-conduct case. The October 9A heads it "The conditions in which the work was
+carried on". It is the first document that puts the Van Blanken picture in front of him.
+
+**Limits of "the same case".**
+- Van Blanken: one stressor (workload), one day, no conflict with management ("plainly and wholly convivial" [54]),
+  won at the first step (not management action).
+- WC/2024/227: 23 causes over a year. Stressor 1 follows the Van Blanken route, most closely at 1(b), 1(h) and 1(k).
+  Stressors 2 and 3 are management action and go by the "not reasonable" route (the employer's own rule, the review
+  decision's finding, "human error"), which Van Blanken did not need.
+- The 15 May 2024 exchange (1(l)) and the GP certificate's "victimizing him" have no counterpart in Van Blanken. They
+  are where s 32(5) can still be argued.
+- Dwyer IC chairs the conference of 21 January 2027 and does not hear the appeal. Van Blanken is a single-member
+  decision. Not checked: whether it was appealed.
+
+⚠ Inference only. Never put to the Commission that the bench "had the picture", and never say Van Blanken decides this
+case.
