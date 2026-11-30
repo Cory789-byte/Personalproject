@@ -3480,3 +3480,17 @@ refuter).**
   reporting to the current line manager" and (Q4) for any adjustment. If the line manager has changed, that question is
   overtaken. A neutral one-line question to HR and Injury Management on who his line manager now is would put the fact
   on the record in the employer's own words.
+
+**E48 addendum 2 · 30 Nov 2026: the line manager's move, taken as fact (Cory; source the Switchboard team).**
+- **Event.** About 16 Nov 2026 Ms Taylor was called to a meeting and moved to another hospital. Her position is
+  advertised internally. The backfill was advertised after she left, so the move was made at short notice by management.
+- **Fit.** It matches the line in the Regulator's outlines, where every conceded fault is put on the line manager
+  ("human error by Ms Taylor"; "a rostering practice issue for the line manager"). It also removes the reporting-line
+  barrier raised in the employer's own RFMI of 31 Jul 2026 (Q3). The reason for the move is not known and is never to
+  be stated.
+- **Adjustments (small; the first hard event on the employer's side since July).**
+  - Concession either way ≈50% → ≈55% (range 45–65).
+  - Contact from Metro South about return to work, or a wider resolution, before 21 Jan: ≈25%.
+  - Ms Taylor is still on the Regulator's witness list at 21 Jan: ≈80%.
+- **Watch.** The end date on the internal advertisement; who signs the next Metro South email; the Regulator's witness
+  list; this week's answer on the three items.
