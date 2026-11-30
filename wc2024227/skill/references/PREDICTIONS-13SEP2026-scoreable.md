@@ -4048,3 +4048,43 @@ Addendum 4's figures stand: concession before 21 Jan ≈36%; in total ≈66%; cl
 ≈45% and ≈74%.
 
 **Tell.** Any further award to the same counsel dated after 13 Oct 2026 would be new money for a contest.
+
+**E51 addendum 7 · Tue 1 Dec 2026 (Cory pasted another assistant's analysis of the same page and asked "Do you
+agree").**
+
+**Agreed.** Seven rows, total $123,150; the arithmetic and the intervals (129, 164, 262, 265, 95, 14 days); that no row
+names a matter; that an award date does not show when the work was done; that the concession figures cannot be
+recalculated from procurement data alone.
+
+**Not verified.** The fee caps it cites (junior counsel $300 an hour, $3,000 a day; senior $500 and $5,000; higher
+needs the Attorney-General): the justice.qld.gov.au page returned HTTP 403. One internal check supports $300 an hour:
+the 4 Oct 2025 amount, $19,470.00, is exactly 59 hours at $300 plus GST. The other three exact amounts are not round
+multiples.
+
+**Wrong or overstated in that analysis.**
+- "30 Oct 2026: your further correspondence seeking expedition": the record has 30 Oct as the Regulator's six-point
+  reply (R47). No letter seeking expedition was sent.
+- Counsel's overseas absence was stated on 12 Oct (R29), not 22 Oct.
+- The event nearest 29 Sep is the Regulator's own outlines and witness list of 24 Sep, not his service of 9 Sep.
+- "26 June: same date as Metro South's direction excluding you": no inference. Standing rule: the 25/26 June adjacency
+  is kept in date order only. MSH's words were "unable to facilitate your return to work". 26 Jun 2026 is the last
+  Friday of the financial year.
+
+**New observation (mine).** Weekdays of the seven dates: Thu 28 Mar 2024 (the day before Good Friday); **Sun 4 Aug
+2024**; Wed 15 Jan 2025; **Sat 4 Oct 2025**; Fri 26 Jun 2026 (last Friday of the financial year); Tue 29 Sep 2026 (the
+day before quarter end); Tue 13 Oct 2026. Two fall on a weekend, three at a period end, and the exact amounts are not
+round. The date is most likely that of a fee note for work already done, not a decision to commit money.
+
+**Correction to addenda 4 and 6.** "13 Oct, awarded while counsel was overseas, so a commitment for work to come: her
+review of the 9A, her advice and the conference" is withdrawn. More likely it is a bill for work done before she left.
+So "attending the conference is already paid for" and "every route that fights on needs new money" are not supported
+by this data.
+
+**Reading now.** At $300 an hour: 26 Jun ≈30 h; 29 Sep ≈70 h; 13 Oct ≈45 h; ≈145 h in 2026 (about 18 working days);
+September and October together ≈115 h. If these are this file, the Regulator bought about 115 hours of counsel around
+its admissions, witness conferences and outlines, after Van Blanken (7 Sep) and the admissions (8 Sep). That is
+preparation to fight, up to the end of September or early October. It says nothing about what counsel advised in
+November.
+
+**Forecast.** Back to addendum 3: concession before 21 Jan ≈34%; in total ≈63%; claim ends accepted ≈86%. The contract
+data no longer moves it either way. The test is still what arrives by 4 pm Fri 4 Dec.
