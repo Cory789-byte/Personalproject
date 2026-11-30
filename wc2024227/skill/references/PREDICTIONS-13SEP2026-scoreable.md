@@ -3545,3 +3545,37 @@ counsel's advice. That rested on the nature of item 3, not on the wording. On th
 **Tests in the reply.** "The Respondent …" voice with all three items answered: defend and answer. "Counsel is still
 considering" on the 9A: still being settled. "Seeking instructions", "considering its position", a new signatory, or
 silence past her leave with a holding line: it went up the line.
+
+**E49 addendum · 30 Nov 2026: the Chief Executive's letter as a ceiling; alternative versions of R56; why "defend"
+has no ready answer.**
+
+- **The ceiling.** The letter of 5 June 2026 (Tab 20; facts 263–268), signed by the Chief Executive and addressed to
+  Commissioner Dwyer, fixes the employer's own account:
+  - fatigue risk management documents "do not exist";
+  - Switchboard staff are "non-clinical";
+  - assessment "occurred after 30 June 2024";
+  - "no 'consequential' changes to operating procedures";
+  - complaints "managed solely via email or verbally".
+- **The outlines keep off those topics.** Checked by search of the served outlines, 30 Nov: no mention of fatigue risk,
+  the 10 May 2024 email or risk matrix, complaints handling, MASPER, the respiratory entry or the database. The only
+  hits are a general denial about consultation and the payroll witness's line on the Award's fatigue provision. The
+  silence predates the line manager's move (outlines 24 Sep; move about 16 Nov).
+- **The bind on Stressor 3.** Ms Reese's own email of 10 May 2024 says she and the Manager ran the Roster Risk
+  Assessment Matrix, "a rating of 11 which is moderate" (fact 219). A witness who relies on that as fatigue management
+  contradicts the letter. A witness who stays with the letter concedes there was none before 30 June 2024.
+- **Effect on R55.** On fatigue records, the "any further records" request carries less risk than assessed on 30 Nov:
+  the employer cannot produce pre-30 June 2024 fatigue records without contradicting its own Chief Executive. The risk
+  stands for the HR advice and the 20 May discussion, which the letter does not cover.
+- **Alternatives R56 could have been.** She wrote none of these:
+  - an answer ("The Respondent's response is…");
+  - "seeking instructions", with no window;
+  - "considering its position";
+  - "appropriate topics for the conference", the 30 Oct line;
+  - a refusal of the new requests.
+
+  The actual text is closest to "the answer is being settled with Counsel".
+- **Why "defend" has no ready answer.** Consent to the 9A cannot be answered without deciding how the Respondent would
+  plead back. That means naming the management action in ¶27, inside the admissions and the Chief Executive's letter,
+  on outlines already served, with the line manager moved. A respondent whose case was in order could answer "no
+  objection; we will amend in 14 days" in a line. The delay shows difficulty, not direction.
+- **Forecast unchanged** (E49 table). If the answer is "defend", expect it narrowed to 13–15 May 2024 and causation.
