@@ -3494,3 +3494,17 @@ refuter).**
   - Ms Taylor is still on the Regulator's witness list at 21 Jan: ≈80%.
 - **Watch.** The end date on the internal advertisement; who signs the next Metro South email; the Regulator's witness
   list; this week's answer on the three items.
+
+**E48 addendum 3 · 30 Nov 2026: Cory's understanding of why the line manager was moved (hearsay from the team).**
+- His information: wider staff issues, candour, hours (he says "possibly") and issues with the union. Not established.
+- **Effect on the read.**
+  - As a signal that the State is preparing for acceptance: weaker. On this account the move is about the manager and
+    the team generally, with his matters one part of it.
+  - As a problem for the Respondent: stronger, if it learns the reasons. Its s 32(5)(a) case needs her evidence that
+    her management was reasonable. Without her it has Ms Reese (second-hand on most particulars) and two payroll
+    officers with no personal dealings.
+- **Forecast unchanged** (concession either way ≈55%). The mechanism changes, not the number.
+- ⛔ **Discipline.**
+  - Nothing about the reasons goes on paper, to anyone.
+  - It is not evidence of 2023–24 and is never put to her in cross-examination; her credit is tested on her own emails.
+  - No written discussion of it with colleagues. Two of them are his witnesses.
