@@ -3863,3 +3863,40 @@ longer what is operating. A plain defend answer would have been sent. ≈5%.
 - A decision above the officer still has to be "concede", and be approved: ≈50% of that branch.
 - Revised: concession before 21 Jan ≈32% (was ≈28%); concession in total ≈60% (was ≈58%); claim ends accepted ≈85%.
 - The test in E51 stands (what arrives by 4 pm Fri 4 Dec).
+
+**E51 addendum 2 · 30 Nov 2026 (Cory): why all three are held together; what counsel is telling the Regulator.**
+
+His premise, taken as given for this entry: the answer is above the officer (he puts it at 100% on her wording, "I
+hope to have a response to you"; the answer promised "following that discussion" did not come from the discussion).
+My own weight for "counsel has not yet given her view" is about one in five.
+
+**Each of the three has only one available answer.**
+- Facts 228–231 are what the 2024 Emergency Code Register records for 17, 18 and 19 March 2024. The Regulator
+  disclosed that register on 12 Oct and confirmed its veracity on 12 and 30 Oct ("Own disclosure").
+- Tab 24 is not cited in the 9A and its contents are already admitted as facts 178–179.
+- Leave for the 9A: the bench told him on 7 Aug to focus the case on the stressors; opposing the document that does
+  so, before the same Member, fails. The officer promised an answer on 6 Nov.
+
+**Inference.** "Yes, yes, yes" needs no decision and takes one line, so the hold is not about the three items. Sending
+them says "we go on, on a complete record" (302 of 303 facts; 39 of 39 documents; the 30 pages on file; 23 causes to
+answer, seven never addressed). The question that has gone up is whether to go on. His 6 Nov email, with her promise to
+answer it, moved that decision from the conference to now.
+
+**Counsel's advice, as the record forces it:** (1) none of the three can be refused; (2) giving them finishes the
+record; (3) the filed statement answers a superseded pleading, paragraph 27 names no management action and that is
+admitted; (4) no evidence on cause, and the first GP notes name pay and roster; (5) the conference is before the Member
+who decided Van Blanken; (6) so decide now whether to continue.
+
+| Counsel's recommendation (on his premise) | P | What it looks like when it arrives |
+|---|---|---|
+| Concede by consent orders | ≈58% | "has reviewed its position"; draft orders; perhaps a new signatory |
+| Narrow: injury not contested, fight 15–16 May 2024 and perception | ≈18% | yes, yes, yes, plus "the issue is confined to s 32(5)" |
+| Full contest: re-plead, more witnesses, examination | ≈12% | consent with conditions; "further evidence"; time sought |
+| Attend the conference first and review after it | ≈10% | yes, yes, "leave at the conference"; the defence not restated |
+| Other | ≈2% | |
+
+- Approval of a concession recommendation ≈85%; communicated before 21 Jan ≈80% of those.
+- **On his premise:** concession before 21 Jan ≈42%; concession in total ≈67%; claim ends accepted ≈88%.
+- **On my weights** (E51 addendum 1): ≈32%; ≈60%; ≈85%. Unchanged.
+- Refinement of the E51 test: three plain answers with the defence restated point to a contest; three plain answers
+  without it point to "conference first".
