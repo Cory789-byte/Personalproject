@@ -47,6 +47,32 @@ the PDF before it goes into a filing.
 - **Timing.** Dwyer IC heard it on Monday 10, Tuesday 11 and Thursday 13 August 2026, the week after the mention of
   7 August in this matter. He delivered it on Monday 7 September 2026, the day before the Regulator's admissions here.
 - ⚠ Allwood, Reeve and the 2024 DAF decision are known here only as quoted in Van Blanken. Read them before citing them.
+- **What the Regulator argued, and what "simplistic" referred to** (third read of the HTML page, 30 Nov 2026; check the
+  PDF before filing).
+  - Facts: Administrative Officer, endoscopy unit, Varsity Lakes Day Hospital (Gold Coast HHS). A third theatre was
+    added in October 2021 [8]; her workload rose by as much as 40%, undisputed [9]. She raised it on 8 March 2022; a
+    colleague asked for another AO on 7 April; the answer "no" came back orally on a KPI comparison, nothing in writing
+    [17]–[21]. On 13 April she formally asked for help; the manager's offer was a "stop gap", "regrettably too little
+    too late" [22]–[23]. On 20 April 2022 she saw her GP: "Needs more staff to manage", reason "Stress" [25]–[26].
+  - The Regulator "abandoned its arguments" on s 32(1) [34]; "the only contention pressed by the Regulator was that
+    Ms Van Blanken's injury arose as a consequence of the exclusions" in s 32(5) [36].
+  - Its management action was "the decision by hospital management to add a third theatre"; counsel also said "a 'lack
+    of support' was (somehow) able to be considered as a feature of management action" [37]. No submission that the
+    action was reasonable is recorded.
+  - Its causal chain: "a decision was made to add a third theatre and the effect of this decision was an increased
+    workload for Ms Van Blanken" [44].
+  - The answer: an operational decision "almost certainly planned and made at the highest levels of management", not
+    management action [40]; "the Regulators case must fail" [41]; alternatively "far too remote to have any causal
+    link" [42]; "The overly simplistic logic of the Regulator's submission collides catastrophically with the common
+    understanding" of operational changes and with the evidence [45]; the decision was "merely the first in a chain
+    of decisions" [47]; staffing difficulties "founded in causative factors far more diverse than the simple addition
+    of a third theatre" [49]; dealings with management "plainly and wholly convivial" [54].
+  - The claim was a s 132A application (assessment of permanent impairment) made in January 2025; she had been off
+    work about two years from October 2022 [31]–[32]. Order 4: the Regulator pays the appellant's costs of the hearing.
+  - The reasons do not say why the Regulator defended, and do not criticise its decision to defend.
+  - ⚠ Limit of the parallel for WC/2024/227: [39]–[40] maps onto Stressor 1 as conditions of the work. It does not
+    reach the 15 May 2024 exchange (1(l)), which is management action on any view; there Van Blanken helps only on
+    cause ([42]–[49]). Not checked: whether the Regulator appealed.
 
 ## 1. How a finding comes off the page
 
