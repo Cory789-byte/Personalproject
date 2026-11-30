@@ -1,8 +1,9 @@
 # The 27 November 2026 email to Ms Matheson, her reply, and the completed 9A: assessment and plan (30 Nov 2026)
 
 ⛔ Internal. Never sent. Produced by a six-lens workflow (audit, disclosure law, opposing counsel, signals, 9A change
-list, next steps) and a synthesis, on Mon 30 Nov 2026. The two adversarial reviewers had not reported when this was
-saved; any corrections are appended at the end. Probabilities are planning estimates and carry a discount for the
+list, next steps) and a synthesis, on Mon 30 Nov 2026. ⚠ **The two adversarial reviewers did not run** (usage limit), so
+this has had no independent fact check beyond the hand checks listed below. Check each 9A change against its source
+as it is made. Probabilities are planning estimates and carry a discount for the
 three earlier concession-leaning forecasts that failed.
 
 **Sources.** `documents/correspondence-2026/2026-11-27_1627_…SENT.txt` (R55) and `2026-11-27_1643_…` (R56).
@@ -16,6 +17,10 @@ three earlier concession-leaning forecasts that failed.
   (`documents/disclosure-2025-07/Disclosure_from_witnesses_part_FRMS_content.pdf` pp 17–18).
 - The Respondent's outlines: he declined to retract, and Ms Taylor removed the email on HR's advice.
 - So three versions are on paper. Resolve from his own sent and deleted items for 15–21 May 2024 before he gives evidence.
+- Four 9A findings spot-checked and confirmed: fact 180 concerns the rostering of 17–18 March 2024, not the 15 April
+  change; "non-clinical" is fact 263, not 265; fact 229 gives two MET calls and one cancellation on 18 March, not three
+  MET calls; Part B.3.1(b) cites the reinstatement matter number and B.3.1(e) sets out the 2026 employment position
+  and the psychiatrist's letters.
 - Gmail checked 30 Nov: nothing since R56. One of the two forwards of R56 bounced, so Gmail may miss mail.
 
 ## 1. Verdict on what he did
