@@ -3601,3 +3601,26 @@ the Regulator then decides what to do.
   - Refuted for this week by a plain numbered answer in the usual form.
 - **Either way** a Regulator-level instruction to counsel is needed before 4 pm Wed 20 Jan 2027, when appearances are
   due. The hypothesis is more likely right about the order than about the week.
+
+**E49 addendum 3 · 30 Nov 2026: "the only reason to go back to the Regulator is a recommendation to concede" (Cory).**
+- **Valid core.** The standing instruction is to defend (16 Jul, 14 Aug). A step inside it needs no new instruction. If
+  the answer has gone to the Regulator, counsel has advised something outside "defend as pleaded".
+- **Not the only reason.** Three things sit outside it:
+  1. concede in whole;
+  2. narrow (for example, give up s 32(1) or the roster and fight on 13–15 May 2024 and causation);
+  3. spend on new evidence (a s 556 examination, an expert, further outlines).
+- **New weight, not in the wording.** Late November is counsel's first detailed look since at least early October.
+  - 12 Oct: counsel "on leave overseas and not contactable until 22 October".
+  - 30 Oct: no detailed consultation "regarding this matter and various correspondence until at least the 9 November".
+  - The outlines of 24 Sep misspell the Respondent's own witnesses ("Ms Tanny Reese", "Ms Kimberly Wight"), which
+    suggests counsel did not settle them. This is an inference.
+
+| Estimate | P |
+|---|---|
+| This round of advice needs a decision above the carriage officer (all evidence; the wording alone gave ≈20%) | ≈30% |
+| If it does: narrow | ≈35% |
+| If it does: examination or expert | ≈30% |
+| If it does: concede in whole | ≈30% |
+| If it does: other | ≈5% |
+| So: a recommendation to concede in whole is now with the Regulator | ≈9% |
+| So: a recommendation to concede in whole or to narrow is now with the Regulator | ≈20% |
