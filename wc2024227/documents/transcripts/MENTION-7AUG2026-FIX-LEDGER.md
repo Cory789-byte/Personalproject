@@ -676,3 +676,18 @@ carried on". It is the first document that puts the Van Blanken picture in front
 
 ⚠ Inference only. Never put to the Commission that the bench "had the picture", and never say Van Blanken decides this
 case.
+
+**Correction to §23 (30 Nov 2026, later; Cory's point).** "Those were only headings, not what I pleaded as the event."
+He is right. The bench read the event sentences aloud, not only the headings:
+
+| Time | Event sentence read by the bench (April pleading) | Label word in the same sentence | Where the event is in the October 9A |
+|---|---|---|---|
+| 12:38 | Directives "bottlenecked emergency workflows and directly caused verifiable delays to the communication of urgent pathology results" (1(a)) | "arbitrary", "unassessed unilateral" | 1(f), 1(g), 1(h) |
+| 34:54 | The entry "regarding the necessity of updating medical on-call contact numbers", removed (1(b)) | "unilaterally removed and destroyed" | 1(a), 1(b) |
+| 38:07 | Leave declined twice against the server log (1(d)) | "capriciously" | 1(e), 2(b) |
+| 53:54–54:01 | Payroll "directed Ms Taylor to process corrections immediately"; not actioned "until the 28th of May" (2(b)) | "Unreasonable Delay" | 2(h) to 2(m) |
+| 54:28–54:41 | "a mere seven-hour break"; "approximately 4 hours of actual sleep" (3(a)) | "mere" | 3(b) |
+
+So on 7 August he had the events, and said their existence "may not be in dispute" (28:45). The "Why not" paragraph
+above put too much on the Stressor 1 heading. What he tested was the label words inside the same sentences. October
+changed the labels, the order and the proof (admitted fact numbers), not the events.

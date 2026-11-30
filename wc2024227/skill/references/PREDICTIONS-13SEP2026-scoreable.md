@@ -3723,3 +3723,55 @@ the Regulator then decides what to do.
 - **If they narrow, the signals are:** "does not contest that the Appellant sustained an injury" or "the issue is
   confined to s 32(5)(a)"; an amended statement built around 13–15 May 2024. A hearing confined that way is the
   Appellant's strongest ground (admitted facts, the roster, pay, and the treating doctors).
+
+### E50 · Monday 30 November 2026: the conference of 21 January 2027 before Dwyer IC, read after Van Blanken and the mention
+
+**Facts relied on.**
+- 7 Aug 2026 mention: the bench read each April event aloud with Ms Matheson and MSH's lawyer present; said the injury
+  is "usually not so much in dispute", the "real crux" is cause, the documents' existence "may not be in dispute", and
+  "if you say something and it's not contradicted … there's a likelihood that it'll be accepted". He also said "I'm
+  not hearing the matter" (45:35) and "if I was presiding on the matter" (34:08).
+- 10–13 Aug: he heard Van Blanken, Ms Matheson instructing. 7 Sep: decided against the Regulator with costs; its
+  s 32(5) logic "overly simplistic" [45].
+- 8 Sep: 298 of 303 facts admitted here, none denied. 24 Sep: four lay outlines; "human error"; "appears to have been
+  made in error"; no medical witness. 1 Oct: the 30-page 9A and the election of the conference.
+- 22 Oct: the Commission offered 3 Dec (PM), its only 2026 date. The Regulator proposed counsel's dates, 21 Jan (all
+  day) and 10 Feb (PM). Listed 21 Jan 2027, 10:00 am; appearances due 4 pm Wed 20 Jan.
+- 30 Oct: Ms Matheson put s 32 and leave for the 9A off to "the additional conference".
+- Appeal Guide 5.1: "No commercial settlement is possible at the conference"; "Following the conference, the Respondent
+  may decide to review its position or consider conceding the appeal where new information is presented"; the Member
+  who chairs "will not be the Member who hears the appeal". Private; not recorded.
+- 9A 1.3–1.4: referral of 16 May 2024 (the day after the request to retract) "for ongoing care and management", no
+  appointment obtained; first-presentation notes of 28 June and 1 July 2024 name rules not followed, pay withheld,
+  overtime not processed and the roster ("lates then earlies"); certificates give 18 June 2024.
+
+**Inference.** The conference is the first time the Regulator must say, to the Member who read these events into the
+record in August and decided Van Blanken in September, what management action it relies on (its paragraph 27 names
+none) and why errors its own witnesses describe are reasonable. Nothing is recorded and he does not hear the appeal,
+so he is free to say what he thinks. Expect him to run it as he ran the mention: stressor by stressor, "is that
+disputed?" to the Regulator, "how did that cause your injury?" to the Appellant. Two questions only: cause and
+characterisation. On his own Van Blanken method (GP note fixes the stressor), the first-presentation notes point at
+pay and roster, which are management action the Regulator's review and witnesses have already called unreasonable or
+error. That leaves the Regulator the 15–16 May 2024 sequence as its cause; the calendar of overlapping dates
+(`THE-27NOV-EMAIL…` §10) is the answer to it.
+
+| Outcome (totals unchanged from E48–E49; re-cut by timing) | Probability |
+|---|---|
+| Concession before 21 Jan (it would show by 4 pm Wed 20 Jan) | ≈16% |
+| Concession in the conference itself | ≈9% |
+| Concession after the conference and before a hearing | ≈30% |
+| Contested or narrowed hearing | ≈33% |
+| Other (adjournment, examination, long delay) | ≈12% |
+
+| Scoreable on the day (from Cory's own note; the conference is not recorded) | Probability |
+|---|---|
+| The Regulator is asked to identify the management action it relies on, or words to that effect | ≈65% |
+| Leave for the 9A is granted or consented to at or by the conference | ≈80% |
+| The Regulator says injury or significant contributing factor is not contested, or that the issue is confined to s 32(5) | ≈40% |
+| The Regulator asks for time to re-plead, add witnesses or obtain a report | ≈45% |
+| The parties are stood down for the Regulator to "seek instructions" | ≈35% |
+| The bench is blunt with the Appellant about length or proof (as on 7 Aug) | ≈70% |
+
+**Limits.** He cannot decide the appeal or compel a concession. A different Member hears it and is not bound by Van
+Blanken. Bluntness toward the Appellant is not the outcome (ledger §7: firm words to him, signals to the Regulator).
+⛔ Never accept discontinuance, remittal or a release of the common-law claim in that room; written terms only.
