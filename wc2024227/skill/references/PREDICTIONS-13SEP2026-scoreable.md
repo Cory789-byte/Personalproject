@@ -3775,3 +3775,54 @@ error. That leaves the Regulator the 15–16 May 2024 sequence as its cause; the
 **Limits.** He cannot decide the appeal or compel a concession. A different Member hears it and is not bound by Van
 Blanken. Bluntness toward the Appellant is not the outcome (ledger §7: firm words to him, signals to the Regulator).
 ⛔ Never accept discontinuance, remittal or a release of the common-law claim in that room; written terms only.
+
+### E51 · Monday 30 November 2026 (later): Cory's challenge to E50; the early-concession number corrected
+
+**His point.** "I think you are hard wrong about the concession your numbers are not adding up given the time and
+response and inference from the regulator."
+
+**Checked.**
+- Ledger: the Regulator's four position replies took 11, 11, 14 and 15 days (R29, R47, R12, R04). The only slower
+  reply on record (R28, 33 days) was waiting on MSH. The 6 Nov request (R53) is at 24 days with no substantive answer.
+  So this reply is gated by someone other than the officer: counsel (her own account, R56), and after counsel she
+  still only "hope[s] to have a response to you early next week".
+- Gmail, 30 Nov: nothing after R56.
+- Counsel here is not the Van Blanken counsel (19 and 20 Oct emails: "she", "her"; 30 Oct: "consult her in detail";
+  Van Blanken: Mr P Rashleigh). Same instructing officer. The Van Blanken record applies to the officer and the
+  institution, not to this counsel's advice. Earlier entries that say "this team" overstate it.
+- Counsel's first dates for the conference were 2, 5 and 6 Nov (R36); the November dates were lost to the
+  Commission's diary. In October the Regulator was ready to attend within a fortnight.
+
+**Where E50 was wrong.** "Concession before 21 Jan ≈16%" counted one route only (a decision above the officer, times
+concede in whole, on the lower figure for that decision). It left out:
+1. R56 supports Cory's assumption that counsel has advised, so a decision above the officer is ≈45–50%, not ≈35–40%;
+2. concession carried inside "counsel is settling the response" (≈5%);
+3. a decision in January before the conference (≈3–4%).
+
+| Outcome | E50 | Now |
+|---|---|---|
+| Concession before 21 Jan | ≈16% | ≈28% (20–35) |
+| Concession in the room | ≈9% | ≈8% |
+| Concession after the conference, before a hearing | ≈30% | ≈22% |
+| **Concession, total** | ≈55% | **≈58% (50–68)** |
+| Contested or narrowed hearing | ≈33% | ≈31% |
+| Adjournment, examination or long delay | ≈12% | ≈11% |
+| Claim ends accepted (by concession, or a hearing won at ≈75%) | not stated | ≈85% |
+
+**Why the total does not go to 80–90%.**
+- On this file, after Van Blanken (7 Sep) and the admissions (8 Sep), the Regulator served outlines (24 Sep) and
+  wrote on 30 Oct as a party going to a hearing.
+- Three earlier concession-leaning reads on this file failed (25 Sep; R34; 30 Oct).
+- The same officer's Van Blanken file went to judgment on undisputed facts.
+- Moving probability earlier takes it out of the later pool. It does not add to the total.
+
+**The test: what arrives by 4 pm Fri 4 Dec (her last day before leave).**
+
+| What arrives | Concession before 21 Jan | Concession, total |
+|---|---|---|
+| All three items answered in "the Respondent" voice, position restated | ≈8% | ≈45–50% |
+| Another holding line ("seeking instructions", "considering its position") | ≈45–50% | ≈70% |
+| Nothing | ≈35–40% | ≈62–65% |
+| "Reviewed its position", draft orders, "without prejudice", or a new signatory | settled | settled |
+
+**Score on:** the next email from the Regulator, or 4 pm Fri 4 Dec 2026, whichever is first.
