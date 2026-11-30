@@ -3579,3 +3579,25 @@ has no ready answer.**
   on outlines already served, with the line manager moved. A respondent whose case was in order could answer "no
   objection; we will amend in 14 days" in a line. The delay shows difficulty, not direction.
 - **Forecast unchanged** (E49 table). If the answer is "defend", expect it narrowed to 13–15 May 2024 and causation.
+
+**E49 addendum 2 · 30 Nov 2026: Cory's hypothesis.** She has spoken to counsel; counsel's advice now goes to the Regulator;
+the Regulator then decides what to do.
+- **True by structure:** counsel advises and the Regulator answers. The answer is never counsel's to give.
+- **Open:** whether a decision above the carriage officer is needed for this week's answer. Held at ≈20% (E49).
+- **For it.**
+  - The 6 Nov model ("a response … as soon as possible following that discussion") did not hold: the discussion happened
+    and no response followed at once.
+  - "I hope".
+  - Consent to the 9A forces a whole-of-case view.
+  - Counsel needs instructions for 21 Jan on s 32(1), ¶27 and the 9A.
+- **Against it for this week.**
+  - A window of days.
+  - Further routine investigations planned.
+  - No change of voice or signatory.
+  - In Van Blanken this team gave up s 32(1) only at the hearing, so its decisions come late.
+- **Scoring.**
+  - Confirmed if, by Fri 4 Dec, there is a holding line, a slip past her leave, a new signatory, institutional wording
+    such as "the Regulator has considered", or item 3 "under consideration".
+  - Refuted for this week by a plain numbered answer in the usual form.
+- **Either way** a Regulator-level instruction to counsel is needed before 4 pm Wed 20 Jan 2027, when appearances are
+  due. The hypothesis is more likely right about the order than about the week.
