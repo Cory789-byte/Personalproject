@@ -3963,3 +3963,41 @@ to Ms Lisa Willson, the Regulator's panel counsel in this appeal, for about $15,
 - On his premise (above the officer = 100%): ≈45% before 21 Jan; ≈74% in total.
 - **New tell.** A second contract to the same counsel over $10,000 in later disclosures would be a hearing brief.
   None would mean no hearing was funded. Published with a lag and not tied to a matter, so weak; prediction only.
+
+**E51 addendum 5 · Tue 1 Dec 2026 (Cory): what OIR paid the same counsel before October.**
+
+**Source.** data.qld.gov.au, Office of Industrial Relations contract disclosure, all 14 searchable files (FY2020-21
+to Jul–Sep 2026), CKAN datastore search on the supplier name. Field is "Award contract date"; there is no payment
+date. Read by a fetch agent on 1 Dec 2026.
+
+| Award date | Value | Description |
+|---|---|---|
+| 28 Mar 2024 | $14,056.30 | Legal Services |
+| 4 Aug 2024 | $23,336.53 | Legal Services |
+| 15 Jan 2025 | $18,298.60 | Legal Services |
+| 4 Oct 2025 | $19,470.00 | Legal Services |
+| **Total, 4 rows** | **$75,161.43** | |
+
+- ⚠ **The reported entry of 13 Oct 2026 (about $15,000) is NOT confirmed.** No October 2026 file is published; the
+  newest is Jul–Sep 2026 (updated 9 Nov 2026). QTenders could not be read. The nearest row is 4 Oct 2025, $19,470.00.
+  If that is the row he saw, it is a year earlier and addendum 4 falls away.
+- No row for her from Nov 2025 to Sep 2026, the months she appeared in this matter (27 Feb, 13 Mar, 7 Apr 2026) and
+  the amended defence was filed (13 May). Possible reasons: each invoice under $10,000 (not published); not yet
+  billed; or rows missing (the Feb–Apr, May–Jun and Jul–Sep 2026 files are flagged incomplete in the datastore).
+- The first two rows pre-date the claim (lodged 1 Jul 2024) and cannot be this matter. None of the four names a matter.
+
+**Reading.**
+- She is paid in blocks of about $14,000–$23,000, roughly one every five to nine months. The amounts are not round
+  ($19,470.00 is $17,700 plus GST), so they look like fees for work done, not budgets.
+- Each block is one whole piece of work: about four to seven days at an assumed $300–$450 an hour (rate not known).
+  That is the size of preparing and running a short hearing, or a full review and advice.
+- **Correction to addendum 4.** "$15,000 is not a hearing budget" was too firm. It is the low end of what she has been
+  paid for a whole engagement. For this matter (seven or more lay witnesses, the doctors, 303 facts) a hearing would
+  need more than her usual block.
+- If a block of about $15,000 was awarded on 13 Oct 2026 for this file, it is the first published-size block on it:
+  larger than anything visible for her three appearances and the defence. What that buys at that date is a full review
+  of the case as re-pleaded, an advice, and the conference.
+- **Numbers.** Addendum 4's figures (≈36% before 21 Jan; ≈66% in total) stand only if the 13 Oct 2026 entry is real.
+  If it is the 2025 row, addendum 3 stands (≈34%; ≈63%).
+- **Tell.** The Oct–Dec 2026 file, when published (the last two files came out about six weeks after the period
+  ended), will show any award to her in that quarter. ⛔ Prediction only. Never in correspondence.
