@@ -4280,3 +4280,26 @@ Guide's agenda, so he will ask it. That, more than the merits, is the reason to 
 
 **Counsel in the room.** s 552B: only with Cory's agreement or the Commission's leave. Agreeing puts the person who advises
 on concession in the room to hear the Member.
+
+**E54 addendum · 2 Dec 2026 (Cory): Legal, whose job was to protect the Chief Executive, let her letter end up in the
+appeal, and it does not look the best.**
+
+- **Two corrections.** Legal acts for Metro South, not for Ms Cridland personally; her signature is what gives the letter
+  its weight. And the letter was always on the Commission's file, because it was written to the Commission. What made it
+  count in the appeal was the sequence: Form 29 items withdrawn (10 Aug); notice to admit (28 Aug); the Regulator admitted
+  what the letter says (8 Sep, ¶¶ 263–268); the 9A sets it against the defence (1 Oct; pp 12, 21–22; Part C ¶2).
+- **Why it was written that way.** In June the task was to resist a non-party disclosure demand. The cleanest objection is
+  that the documents do not exist. Each reason given became a statement of fact by the employer's head: the fatigue risk
+  management documents "do not exist"; the training "only applies to health practitioners and clinical assistants" and
+  Switchboard staff are non-clinical [¶¶ 263, 265]; assessment at the Switchboard "occurred after 30 June 2024" [¶ 264];
+  "no 'consequential' changes" [¶ 266]; complaints "managed solely via email or verbally" [¶ 267]. A choice that made
+  sense for the disclosure fight carries its cost in the appeal.
+- **Who is boxed in.** Metro South: its staff will not contradict their Chief Executive, and with the Executive Director
+  leaving nobody senior will revisit it. The Regulator: cannot deny what the employer's head wrote; its outlines do not
+  touch those subjects; its defence says the management was reasonable.
+- **How it looks.** At the conference, the Member sees the employer's head saying the records that would show fatigue was
+  managed do not exist, beside the Regulator saying the management was reasonable. At a hearing, a decision in the Van
+  Blanken form would set those statements out as facts, in published reasons. Metro South has an interest in that not
+  happening; the Regulator, defending Metro South's management, knows it. That is their consideration. ⛔ Never raised by
+  Cory, never used as leverage, never on paper.
+- **Forecast.** No change: the letter has been in the record since June. It explains why the totals lean as they do.
