@@ -4355,3 +4355,19 @@ method, and stay out of everything. Not decided: the onus, the doctors' link by 
   announcement in the documents held (he is on the team list) and the "opportunity" description reaching staff second-hand
   two weeks later. Consistent with E52–E53: hers employer-initiated; Ms Thorburn's an ordinary planned exit.
 - ⛔ Still no reason shown or recorded.
+
+**E55 addendum 2 · 2 Dec 2026 (Cory): both going in the same week is extraordinary given the time of the appeal.**
+
+- **Chance alone.** Two departures at independent dates over a two-year matter land within seven days of each other about
+  2% of the time. About fifteen Metro South people are named in this matter; at ordinary turnover, three to five of them
+  would leave over two years, and then some two would fall in the same week about 6–17% of the time. Unusual, not
+  extraordinary on timing alone.
+- **Visible week is not decision week.** An executive leaving after seven years, with notice and a farewell, is normally
+  settled weeks or months before it is announced. Ms Taylor's was decided on the day. The two decisions were probably not
+  made in the same week (same week ≈20%).
+- **Shared trigger.** What would make it extraordinary is one cause behind both. The documents point the other way: one
+  planned and thanked, one abrupt. A shared trigger ≈15%; one connected to this matter ≈5%.
+- **The appeal's timing.** The obvious triggers in the appeal were September and October (admissions 8 Sep, outlines
+  24 Sep, the 9A 1 Oct) and the listing on 3 Nov. What does coincide, whatever the cause: the Regulator took counsel's view
+  (23–27 Nov) in the week the second departure was announced and a week after the first. That effect is already counted
+  (E52–E55). Totals unchanged.
