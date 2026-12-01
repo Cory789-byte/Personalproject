@@ -4088,3 +4088,65 @@ November.
 
 **Forecast.** Back to addendum 3: concession before 21 Jan ≈34%; in total ≈63%; claim ends accepted ≈86%. The contract
 data no longer moves it either way. The test is still what arrives by 4 pm Fri 4 Dec.
+
+### E52 · Wednesday 2 December 2026, early morning AEST: Ms Taylor and Ms Thorburn both leave their roles (ledger E14, E16–E18)
+
+**Verified from documents (uploaded by Cory 1 Dec).**
+
+| Date | Document | What it says |
+|---|---|---|
+| Wed 4 Nov | Taylor to Cory | still managing his leave (myHR before the 9 Nov payroll cut-off) |
+| about Mon 16 Nov | Cory's information from the team (E14) | a meeting, then the move |
+| Wed 18 Nov, 3:50 pm | coordinator to the team, addressed to her | "Chloe is on emergent leave tonight"; on-call covered "at the request of Cheryl Cross" |
+| Mon 23 Nov, 1:10 pm | Chief Executive, all staff | Ms Thorburn "will soon be leaving Metro South Health. After seven years in the role, Chris will be exploring new opportunities"; interim, Dr Susan O'Dwyer |
+| Mon 30 Nov, 10:25 am | union organiser to members | "Chloe has taken up another opportunity in QLD Health and as a result a new acting manager has taken over in the interim"; Mr Hughes and Ms Roberts "recently returned from leave"; roster proposal to go to consultation with all staff |
+
+Gmail to the morning of Wed 2 Dec: nothing from the Regulator. "Early next week" now rests on Wed 2 Dec; her last day
+before leave is Fri 4 Dec.
+
+**Ms Taylor: how it happened (reading of the dates only).**
+- About two weeks from the meeting to another role, with unplanned ("emergent") leave in between. That fits a move the
+  employer arranged better than a job she applied for and was offered: ≈65 / 35. A competitive appointment in Queensland
+  Health usually takes longer than two weeks.
+- The Regulator's own outline describes her as manager "in an acting capacity". If that was still so in 2026, ending
+  the arrangement is an administrative step that can be done in days.
+- She was central to three formal processes at once: the Regulator's first-named witness in this appeal (outline,
+  24 Sep); the signatory of "unable to facilitate your return to work" in his employment dispute (26 Jun, 2 Jul); and
+  the manager of the roster under union negotiation. The union's email sets her departure beside that negotiation
+  moving to consultation. It does not mention the appeal.
+- ⛔ Why she moved is not shown and is never to be recorded, used or put to any witness.
+
+**Ms Thorburn.**
+- Her part in this file was procedural (E17). The announcement has the usual features of an ordinary executive
+  departure: seven years in the role, no destination named, an interim from another portfolio, recruitment to follow.
+  That wording is used for both voluntary departures and contract ends.
+- Connection to this matter: under 5%.
+
+**The two together.** Not linked to each other on the documents: different levels, different stated reasons, one week
+apart, in a health service of Metro South's size.
+
+**Effects.**
+1. Witness: Ms Taylor is still in Queensland Health, so she can be called and, if needed, compelled. She would now give
+   evidence about a team she no longer manages, and conferring with her goes through a different workplace. Her outline's
+   concessions stand ("human error"; removed the 15 May email "Acting on HR's advice").
+2. The one real contest (1(l), 15 May 2024) rests on Ms Reese and Ms Taylor. Calling a manager who has just left the team
+   adds uncertainty for the Regulator: a small push away from a hearing.
+3. The 27 Nov requests (R58) need the Regulator to ask MSH, now through an acting manager and an interim executive.
+   Later than 18 Dec is now more likely than not (≈60%).
+4. The three 6 Nov items do not depend on MSH. The hold on them is unaffected.
+5. Employment track: the reporting line the RFMI asked about (31 Jul 2026, Q3, "reporting to the current line manager")
+   no longer exists. Interim leadership at executive level tends to hold positions rather than change them.
+
+| | Before (E51 add. 7) | Now |
+|---|---|---|
+| Ms Taylor still on the Regulator's witness list at 21 Jan | ≈80% | ≈70% |
+| Concession before 21 Jan | ≈34% | ≈36% |
+| Concession in total | ≈63% | ≈65% |
+| Claim ends accepted | ≈86% | ≈87% |
+
+On his premise (the decision is above the officer): ≈47% before 21 Jan; ≈76% in total.
+
+**Held, not for use (E18).** The union's fix (pay 7.6 ordinary hours per shift with an ADO; "industrially compliant and
+can be implemented in the current system") matches the mechanism in Ms Earl's outline (hours over contract trigger an
+automatic reduction) and several Stressor 2 corrections ("too many ordinary shifts"; hours above the contracted 76). It
+supports reading the pay problem as structural. 2026, a union document, employment track: never to the Regulator.

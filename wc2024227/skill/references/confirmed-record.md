@@ -291,11 +291,22 @@ costs reserved.
 - Form 29 served by email **22 Apr 2026 at 5:08 PM** on Thorburn as the representative service
   address for the 2nd and 3rd Affected Parties under Schedule 1, copying appeals@oir and
   Matheson personally.
-- ⭐ **Thorburn replied at 5:26 PM — eighteen minutes later** — confirming he had forwarded it
+- ⭐ **Thorburn replied at 5:26 PM — eighteen minutes later** — confirming she had forwarded it
   to the **Chief People and Partnerships Officer** to action, "on the basis the matter fell
   within that officer's portfolio", copied to OIR-Appeals and Matheson.
   ⇒ **NEW ACTOR: the Chief People and Partnerships Officer.** Add to the ledger and the IP Act
   custodian list.
+- **Correction and update (1 Dec 2026).** Ms Thorburn's pronoun is "her" (the Chief Executive's all-staff message of
+  23 Nov 2026). That message states she "will soon be leaving Metro South Health. After seven years in the role,
+  Chris will be exploring new opportunities", and that Dr Susan O'Dwyer, Executive Director Medical Services, will
+  lead the Clinical Governance, Risk and Legal portfolio in the interim while a recruitment process is undertaken.
+  It also refers to "our General Counsel". (`documents/correspondence-2026/2026-11-23_1310_MSH_Comms_CE_Cridland_all-staff_Thorburn_leaving_MSH_interim_ODwyer.pdf`; ledger E17.)
+- **Ms Taylor (1 Dec 2026).** Still managing his leave on 4 Nov 2026. On 18 Nov 2026 a Switchboard coordinator wrote
+  to the team, addressed to her, that "Chloe is on emergent leave tonight", covering after-hours on-call "at the
+  request of Cheryl Cross" (role not in the record). On 30 Nov 2026 the union organiser told members: "Chloe has
+  taken up another opportunity in QLD Health and as a result a new acting manager has taken over in the interim."
+  (Ledger E14, E16, E18.) ⛔ No reason for the move is recorded anywhere, and none is to be.
+
 - MSH had **eight days of internal handling** before filing its application.
 - MSH's application ground: it "has not received the appeal notice (Form 9) and statement of
   facts and contention (Form 9A) … which were necessary to assess the relevance". Answered:
