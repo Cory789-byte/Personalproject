@@ -4336,3 +4336,22 @@ appeal, and it does not look the best.**
 Regulator had to admit, and the 9A set each beside the defence. The bench pointed the way on 7 Aug (15:36, 28:28); he
 accepted at 30:13 and executed it in five weeks (mention ledger §7). The two departures are Metro South's, not part of the
 method, and stay out of everything. Not decided: the onus, the doctors' link by stressor, and 15 May 2024.
+
+**E55 addendum · 2 Dec 2026 (Cory): was the wording similar for both?**
+
+| | Ms Taylor | Ms Thorburn |
+|---|---|---|
+| Source | union organiser, relaying: "I've been advised that …" (30 Nov) | Chief Executive, all staff (23 Nov) |
+| Words | "has taken up another opportunity in QLD Health" | "will be exploring new opportunities" |
+| Tense; destination | done; within Queensland Health, unnamed | future; none named; "leaving Metro South Health" |
+| Interim | "a new acting manager has taken over in the interim" | "will lead … in the interim while we undertake a recruitment process" |
+| Notice | none: left the afternoon she was called in (team, E14) | "will soon be leaving" |
+| Thanks | none in the documents held; 18 Nov team email said only "on emergent leave tonight" | seven years, achievements, "Please join me in thanking Chris" |
+| Reason given | none | none |
+
+- Shared words ("opportunity", "in the interim", no reason) are standard departure language, used whether or not the person
+  chose to go. They show no common cause or author.
+- The information is in the differences: an announced, thanked exit with notice, against a same-day exit with no
+  announcement in the documents held (he is on the team list) and the "opportunity" description reaching staff second-hand
+  two weeks later. Consistent with E52–E53: hers employer-initiated; Ms Thorburn's an ordinary planned exit.
+- ⛔ Still no reason shown or recorded.
