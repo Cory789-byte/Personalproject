@@ -4473,3 +4473,12 @@ manager or an executive on contract; tested from 8% to 25%. "Same week" = within
   prove a plan. Metro South will point to its own history (the 8 Sep 2025 attendance letter). ⛔ Date order only; never
   in the appeal.
 - A plan aimed at him running through the whole sequence: not shown.
+- (Cory: "what I meant is how I got the Chief Executive to sign it".) How it reached her: served at executive level (his
+  choice of Ms Thorburn's office, 22 Apr); lawyers' request for time (30 Apr); compliance paused by the Commission (7 May);
+  Metro South absent and the Commissioner noting it, with a 4 pm 5 Jun deadline (22 May); the reply then came from the
+  "Office of the Chief Executive", addressed "Dear Commissioner Dwyer", offering "a Principal Lawyer … to be available to
+  assist" (5 Jun). Most likely reading: a reply from the top to a Commissioner who had noted the employer's absence.
+  His: the executive-level service; the 20-item breadth, which forced a reason per item ("The requested records do not
+  exist" first appears at Items 1 and 2); pressing it to a mention. Not his: the Commissioner's note and deadline; Metro
+  South's choice of signatory. His by design: the second half, turning the letter into admitted facts (28 Aug notice;
+  8 Sep admissions; 1 Oct 9A). The breadth the bench criticised on 7 Aug is what produced the itemised reasons.
