@@ -306,6 +306,10 @@ costs reserved.
   request of Cheryl Cross" (role not in the record). On 30 Nov 2026 the union organiser told members: "Chloe has
   taken up another opportunity in QLD Health and as a result a new acting manager has taken over in the interim."
   (Ledger E14, E16, E18.) ⛔ No reason for the move is recorded anywhere, and none is to be.
+- **Prior notice? (checked 2 Dec 2026).** Ms Thorburn's first appearance anywhere in the matter record is Cory's own email
+  of 22 Apr 2026, 5:08 pm, serving the Form 29 on her office as the service address he chose for the Line Manager and the
+  Director. She is on the Commission's emails from 1 May 2026 onward. No earlier notice to her is recorded. Metro South
+  itself had been supplying the Regulator since at least the 14 Jul 2025 production.
 
 - MSH had **eight days of internal handling** before filing its application.
 - MSH's application ground: it "has not received the appeal notice (Form 9) and statement of

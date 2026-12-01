@@ -4371,3 +4371,18 @@ method, and stay out of everything. Not decided: the onus, the doctors' link by 
   24 Sep, the 9A 1 Oct) and the listing on 3 Nov. What does coincide, whatever the cause: the Regulator took counsel's view
   (23–27 Nov) in the week the second departure was announced and a week after the first. That effect is already counted
   (E52–E55). Totals unchanged.
+
+**E55 addendum 3 · 2 Dec 2026 (Cory): "they all work together"; Ms Thorburn had prior notice of the Form 29 and knew who
+to send it to.**
+
+- Working together: shown and lawful. Metro South supplied the Regulator from at least 14 Jul 2025 (witness-conferencing
+  pages, payroll, fatigue documents); Form 29 routed to the Chief People and Partnerships Officer in 18 minutes (22 Apr
+  2026); Legal's extension application and HR's Director forwarding to the Registry (30 Apr); the Chief Executive's
+  objection (5 Jun); four Metro South employees as the Regulator's witnesses (24 Sep). The Regulator defends the
+  employer's management and needs its documents and witnesses.
+- Prior notice: not shown. Her first appearance is his own service email; knowing where to route a notice about HR
+  records is her role. Quick, not prior knowledge.
+- Coordination on the file does not make the two departures coordinated (shared cause ≈15%; connected to this matter
+  ≈5%, unchanged).
+- ⛔ The "they all work together" framing never reaches paper or the conference room: it reads as the "broader grievance"
+  of 7 Aug (57:13), raises his own standard of proof for serious allegations, and invites s 32(5)(b) perception.
