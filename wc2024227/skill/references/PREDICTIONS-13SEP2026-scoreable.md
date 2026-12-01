@@ -3740,7 +3740,8 @@ the Regulator then decides what to do.
 - 30 Oct: Ms Matheson put s 32 and leave for the 9A off to "the additional conference".
 - Appeal Guide 5.1: "No commercial settlement is possible at the conference"; "Following the conference, the Respondent
   may decide to review its position or consider conceding the appeal where new information is presented"; the Member
-  who chairs "will not be the Member who hears the appeal". Private; not recorded.
+  who chairs "will not be the Member who hears the appeal". ⛔ Corrected 2 Dec: the conference itself is recorded and
+  transcribed (Guide 5.2); only a private conference, when the Member goes "off the record" with each side, is not.
 - 9A 1.3–1.4: referral of 16 May 2024 (the day after the request to retract) "for ongoing care and management", no
   appointment obtained; first-presentation notes of 28 June and 1 July 2024 name rules not followed, pay withheld,
   overtime not processed and the roster ("lates then earlies"); certificates give 18 June 2024.
@@ -3763,7 +3764,7 @@ error. That leaves the Regulator the 15–16 May 2024 sequence as its cause; the
 | Contested or narrowed hearing | ≈33% |
 | Other (adjournment, examination, long delay) | ≈12% |
 
-| Scoreable on the day (from Cory's own note; the conference is not recorded) | Probability |
+| Scoreable on the day (from Cory's own note, or the transcript of the recorded part) | Probability |
 |---|---|
 | The Regulator is asked to identify the management action it relies on, or words to that effect | ≈65% |
 | Leave for the 9A is granted or consented to at or by the conference | ≈80% |
@@ -4220,3 +4221,62 @@ On his premise (the decision is above the officer): ≈51% before 21 Jan; ≈78%
 
 **Discipline.** Nothing he sends changes. The move stays off every page. If the Regulator raises witness availability,
 acknowledge in one line and adopt nothing.
+
+### E54 · Wednesday 2 December 2026: what Dwyer IC does at the conference of 21 January 2027, after both departures
+
+**Correction.** In E50 and in chat (30 Nov) I said "nothing is recorded". Wrong. Guide 5.2: the conference is recorded and
+transcribed; the Member may go "off the record" into a private conference with each side, which is not.
+
+**Cory's point (2 Dec): Ms Thorburn was in charge of what he said or claimed, and of clinical governance, so it goes up
+the line.**
+- Shown: her division was Clinical Governance, Risk and Legal. Its legal service ran Metro South's response to the
+  Form 29 and the Chief Executive's letter of 5 June 2026 (Ms Ruttan for enquiries). What he raised in 2024 (contact and
+  paging accuracy, fatigue risk, complaints handling) is that division's subject matter.
+- Not shown: on 22 Apr 2026 she forwarded the Form 29 to the Chief People and Partnerships Officer "as this is in his
+  portfolio", so the records sat with HR. Whether his 2024 complaints or the disclosure reached her division is not in
+  the record; the Ethical Standards Unit's place in the structure is not recorded.
+- "Up the line": the chain that answers for Metro South on his claims runs from the manager, to the division that ran
+  the legal response, to the Chief Executive, who signed the 5 June letter herself. The two links below her changed in
+  one week (about 16 Nov; 23 Nov). Her signature remains, on the letter the 9A sets against the Regulator's defence.
+  During an interim, nobody at Metro South will revisit the Chief Executive's own words: the letter is fixed.
+
+**His March view (Cory's account).** At the first conference, 13 Mar 2026, he called it about a coin flip. Since then,
+in his own sight: the 9A focused on the stressors, as he asked on 7 Aug; 298 of 303 facts admitted, none denied; the
+outlines conceding "human error" and "appears to have been made in error"; no medical witness; ¶27 still naming no
+management action; and his own Van Blanken reasons (7 Sep). Not in his sight unless the Regulator says so: the witness
+change. ⛔ Cory never raises it.
+
+**How he runs it (Guide 5.2 agenda; his 7 Aug method).**
+
+| Step | What he asks | Where it lands now |
+|---|---|---|
+| The 9A | leave | granted or consented ≈85%; a remark on length ≈60% |
+| s 32 elements | "Is injury agreed? Significant contributing factor?" | its own review found both; no medical witness; conceded in Van Blanken |
+| Management action | "Which action, and when?" | ¶27 names none; whatever it names is either called "error" by its own witnesses (roster, leave) or the 15 May 2024 exchange |
+| Witnesses and days | "Who are you calling, and how long?" | its first-named witness left the workplace the afternoon she was called in: say so in front of him, or keep her on the list |
+| Directions | a timetable to hearing | amended statement naming its management action; updated outlines; medical evidence; s 554 exchange |
+| Private conference | what he makes of each side's prospects | the Regulator: its case now rests on 15 May 2024 and a manager who has left; Cory: length, and the doctors' link stressor by stressor |
+
+**Forecast, if the conference goes ahead (≈59%).**
+
+| Event on the day | P |
+|---|---|
+| He asks about witnesses and hearing days | ≈90% |
+| He asks the Regulator to identify the management action relied on | ≈75% |
+| Leave for the 9A granted or consented | ≈85% |
+| He goes into private conference with each side | ≈70% |
+| He gives the Regulator a view on its prospects in private | ≈65% |
+| The Regulator says Ms Taylor will not be called, or is "to be confirmed" | ≈40% |
+| He sets a date for the Regulator to advise its position | ≈60% |
+| If no concession: an amended statement from the Regulator particularising ¶27 is directed | ≈60% |
+| Firm with Cory on length or proof | ≈70% |
+| Concession in the room | ≈13% (≈8% overall) |
+| Concession within about six weeks after it | ≈34% (≈20% overall) |
+
+Totals unchanged from E53: before 21 Jan ≈41%; in total ≈69%; claim ends accepted ≈88%.
+
+**Inference.** The question the Regulator least wants to answer in front of him is "who are you calling?". It is on the
+Guide's agenda, so he will ask it. That, more than the merits, is the reason to resolve before 4 pm Wed 20 Jan.
+
+**Counsel in the room.** s 552B: only with Cory's agreement or the Commission's leave. Agreeing puts the person who advises
+on concession in the room to hear the Member.
