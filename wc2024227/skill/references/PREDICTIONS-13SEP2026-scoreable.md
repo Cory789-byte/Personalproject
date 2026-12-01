@@ -4303,3 +4303,36 @@ appeal, and it does not look the best.**
   happening; the Regulator, defending Metro South's management, knows it. That is their consideration. ⛔ Never raised by
   Cory, never used as leverage, never on paper.
 - **Forecast.** No change: the letter has been in the record since June. It explains why the totals lean as they do.
+
+### E55 · Wednesday 2 December 2026: the letter and both moves together; when a concession would show
+
+**Reading.** Metro South's side of the case has given way at the three levels the Regulator's defence stands on.
+
+| Level | What happened | Effect on "reasonable management action" |
+|---|---|---|
+| Chief Executive | 5 Jun letter, admitted as to its contents 8 Sep (¶¶ 263–268) | the employer's head says the records that would show fatigue was managed "do not exist" |
+| Executive Director over Legal and governance | leaving (23 Nov); interim from another portfolio | nobody senior to revisit the letter or steer support for a hearing |
+| Line manager | called in, left that afternoon (about 16 Nov) | the first-named witness is out of the workplace |
+
+- What the Regulator keeps: the 15 May 2024 exchange (Ms Reese), the documents, payroll witnesses with "no personal dealings",
+  no medical witness.
+- The choice: concede (consent orders, no published reasons, a signature) or fight (a second and larger brief, a lead
+  witness from outside the workplace, support from an interim team, and a decision in the Van Blanken form setting out the
+  letter and the "error" concessions as facts).
+- Why slow: the decision sits above the officer and may need Metro South's input on witnesses while its people are in
+  transition; the officer is on leave 7–11 Dec; closedown follows.
+- ⛔ Not tuned to a target: the letter was already in the record; the moves were priced in E52–E53. Totals unchanged.
+
+| When a concession before 21 Jan would show | P |
+|---|---|
+| By 4 pm Fri 4 Dec | ≈7% |
+| Mon 14 – Wed 23 Dec | ≈14% |
+| Mon 4 – 4 pm Wed 20 Jan | ≈20% |
+| **Before 21 Jan** | **≈41%** |
+| Concession in total | ≈69% |
+| Claim ends accepted | ≈88% |
+
+**Method (Cory: "litigation genius").** The admissions route turned the Chief Executive's objection into facts the
+Regulator had to admit, and the 9A set each beside the defence. The bench pointed the way on 7 Aug (15:36, 28:28); he
+accepted at 30:13 and executed it in five weeks (mention ledger §7). The two departures are Metro South's, not part of the
+method, and stay out of everything. Not decided: the onus, the doctors' link by stressor, and 15 May 2024.
