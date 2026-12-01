@@ -4403,3 +4403,9 @@ to send it to.**
   "the statutory seven-day period") runs from service, so routing it the same evening protects the employer's time. Her
   reply went to him with OIR-Appeals and Ms Matheson copied. Delegation in the open, not avoidance; no link to a
   departure announced seven months later.
+- (Cory: "surprising how fast they moved on it".) Only the hand-off was fast. After it: extension request on day 8 (30 Apr);
+  no compliance "until after the matter is discussed at the mention on 22 May" (Registry, 7 May); Metro South absent from
+  that mention; objection at 3:02 pm on 5 Jun for a 4:00 pm deadline, 44 days after service. Same pattern on the
+  Regulator's side: 30 Oct reply at 3:59 pm for a 4:00 pm deadline. Both acknowledge at once and give substance at the
+  deadline. With no date set on the 6 Nov or 27 Nov requests, the hard deadline ahead is 4:00 pm Wed 20 Jan 2027
+  (appearances).
