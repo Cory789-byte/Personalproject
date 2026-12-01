@@ -4399,3 +4399,7 @@ to send it to.**
   known the contents in advance would not write that.
 - Reading: triage on the covering email at the end of a working day, not prior knowledge. Unchanged: no link to the
   departures.
+- (Cory: "and to get it off her desk so fast".) The seven-day period to object (r 64E; Metro South's own words on 30 Apr:
+  "the statutory seven-day period") runs from service, so routing it the same evening protects the employer's time. Her
+  reply went to him with OIR-Appeals and Ms Matheson copied. Delegation in the open, not avoidance; no link to a
+  departure announced seven months later.
