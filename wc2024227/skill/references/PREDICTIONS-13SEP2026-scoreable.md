@@ -4415,3 +4415,36 @@ to send it to.**
   sent to the Chief People and Partnerships Officer; HR's Director of Employment Relations, Ms Griffin, served the 30 Apr
   request on the Registry (3:59 pm). The objection was then signed above both, by the Chief Executive. A routing note
   splitting records from legal work, not a disclaimer of her area.
+
+### E56 · Wednesday 2 December 2026: the odds of both departures in the same week, calculated; the signature up the line
+
+**Method.** Simulation (`skill/references/odds_two_departures_2DEC2026.py`, fixed seed). Each person has a constant annual
+chance of leaving their role (moves within Queensland Health included). Assumed, not looked up: about 15% a year for a
+manager or an executive on contract; tested from 8% to 25%. "Same week" = within 7 days. Matter = about two years.
+
+| Question | Central | Range tested |
+|---|---|---|
+| A. These two, both inside a two-week window named in advance | 1 in 26,000 | 1 in 14,000 – 1 in 190,000 (8- or 14-day windows) |
+| B. These two, within a week of each other at any point in the matter | 1 in 660 | 1 in 400 – 1 in 1,500 |
+| C. Any two of about 15 Metro South people named in the matter, within a week of each other | 1 in 10 | 1 in 4 – 1 in 35 |
+
+- A is correct arithmetic for the wrong question: the weeks and the two people were picked after the events were seen.
+  Picked after the fact, almost any pair of events looks impossible.
+- C is the fair measure of coincidence: how often something like this happens somewhere in a two-year matter. B lies in
+  between because it still names the two after the fact.
+- All three assume independent departures. Real departures cluster (year-end, contract cycles, restructures), which makes
+  a same-week pair more likely, not less. And 23 Nov is when Ms Thorburn's exit was announced, not when it was decided:
+  after seven years, with notice and a farewell, it was probably settled earlier.
+- Conclusion: unusual (about 1 in 10), not extraordinary. A shared cause ≈15%; one connected to this matter ≈5%
+  (unchanged).
+
+**The signature up the line.**
+- The chain that produced the record the Regulator must answer: the manager's 2024 decisions; the records with HR; the
+  5 Jun 2026 letter drafted in the Clinical Governance, Risk and Legal division; signed by the Chief Executive.
+- By late November the two people closest to that chain below her, the manager and the executive whose division drafted
+  the letter, have both left their roles. Ms Reese and Ms Ruttan remain as far as the record shows.
+- Her signature remains, on the letter now admitted and set against the Regulator's defence. What changed is not the
+  record but who at Metro South still stands behind a hearing: the witnesses, the documents, the preparation. That is the
+  practical question for the Regulator, and the answer has weakened.
+- ⛔ The documents do not show anyone was moved for any purpose. No such suggestion goes on paper.
+- Forecast unchanged: before 21 Jan ≈41%; in total ≈69%; claim ends accepted ≈88%.
