@@ -4386,3 +4386,16 @@ to send it to.**
   ≈5%, unchanged).
 - ⛔ The "they all work together" framing never reaches paper or the conference room: it reads as the "broader grievance"
   of 7 Aug (57:13), raises his own standard of proof for serious allegations, and invites s 32(5)(b) perception.
+
+**E55 addendum 4 · 2 Dec 2026 (Cory): a Form 29 cannot be read in 20 minutes.**
+
+- Agreed: the sealed Form 29 is 15 pages. Her reply does not claim she read it: "I have forwarded your email to the Chief
+  People and Partnerships Officer to action as this is in his portfolio" (22 Apr, 5:26 pm).
+- The covering email (5:08 pm) told her what it was ("a sealed Form 29 Notice of Non-Party Disclosure") and whom it
+  concerned (the Switchboard Line Manager and Director, Affected Parties 2 and 3). That is enough to route it to HR.
+- Metro South's own first step, eight days later (30 Apr, Ms Ruttan to the Registry): it could not object in time because
+  it had not received the Form 9 and Form 9A, "which were necessary to assess the relevance of the documents sought", and
+  "the volume and scope of the documents sought … will require further time for proper review". An organisation that had
+  known the contents in advance would not write that.
+- Reading: triage on the covering email at the end of a working day, not prior knowledge. Unchanged: no link to the
+  departures.
