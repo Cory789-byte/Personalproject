@@ -4150,3 +4150,73 @@ On his premise (the decision is above the officer): ≈47% before 21 Jan; ≈76%
 can be implemented in the current system") matches the mechanism in Ms Earl's outline (hours over contract trigger an
 automatic reduction) and several Stressor 2 corrections ("too many ordinary shifts"; hours above the contracted 76). It
 supports reading the pay problem as structural. 2026, a union document, employment track: never to the Regulator.
+
+### E53 · Wednesday 2 December 2026, morning AEST: both moves read together with the Regulator's silence
+
+**Fact corrected (Cory, 2 Dec; from the Switchboard team, all confirming).** Ms Taylor was called into an office and
+left the workplace that afternoon (about 16 Nov). "Taken up another opportunity in QLD Health" (30 Nov) is the
+employer's account as relayed to the union. E52's ≈65/35 is replaced: the employer initiated the departure ≈95%.
+⛔ Why is not shown, and is never recorded, used, put to a witness, or mentioned to the Regulator or the Commission.
+
+**Checked.** Gmail to the morning of Wed 2 Dec: nothing from the Regulator.
+
+**The sequence.**
+
+| Date | Metro South | The Regulator |
+|---|---|---|
+| 24 Sep | | Outlines served; Ms Taylor first-named |
+| 29 Sep, 13 Oct | | Counsel's two awards |
+| 6 Nov | | Officer: answer "as soon as possible following" the discussion with counsel |
+| about 16 Nov | Ms Taylor called in; leaves that afternoon | |
+| 18 Nov | "on emergent leave tonight" | |
+| 23 Nov | Executive Director over Legal announced as leaving | |
+| 23–27 Nov | | Officer in communication with counsel |
+| 27 Nov | | "I hope to have a response to you early next week"; new requests (all about Ms Taylor's and HR's 15 May 2024 handling) need "investigations" |
+| 30 Nov | Union told "another opportunity"; acting manager | |
+| 2 Dec, am | | Nothing |
+
+**The bigger inference.**
+- The Regulator defends Metro South's management action through Metro South's manager. About a week before the
+  Regulator's officer took counsel's view, Metro South had her leave the workplace the same afternoon she was called in.
+  The executive over the legal team that handled the Form 29 was then announced as leaving. Metro South's side of the
+  case changed underneath the Regulator in the fortnight before the advice.
+- Did the Regulator know when it took advice? Metro South Legal is the Regulator's channel to its witnesses, and knows
+  she is one. Known by 27 Nov ≈55%. Known by the time it answers ≈85%, because the 27 Nov requests can only be
+  investigated by asking about her actions.
+- Either way the silence has a concrete cause beyond the merits: the Regulator is deciding with the change known, or
+  it is finding out where its lead witness stands from a Metro South in transition (an acting manager, an interim
+  executive). Both make a plain "defend" answer less likely, not more.
+- A same-day departure gives the Regulator something it did not have: a reason to review its position that is not
+  "we were wrong". That is the Appeal Guide's "new information ... not yet considered", and its witness position.
+- For a hearing, its first-named witness on reasonable management action would be a manager whose own employer had
+  her leave the workplace the day she was called in. Any witness's credit is open in cross-examination. The Regulator
+  cannot know what that would open, and does not want to learn it in the witness box. (Cory never raises it; the
+  Regulator does not know that.)
+- Counterweight. The admitted documents carry most of the case, Ms Reese and the payroll witnesses remain, and she can
+  still be called (another part of Queensland Health). Losing her weakens the defence; it does not end it.
+- The two departures are still not shown to be linked to each other. The Thorburn link to this file stays under 5%.
+
+| | E52 | Now |
+|---|---|---|
+| The employer initiated Ms Taylor's departure | ≈65% | ≈95% |
+| Regulator knew before counsel's consultation | — | ≈55% |
+| Regulator knows by the time it answers | — | ≈85% |
+| Ms Taylor still on the Regulator's witness list at 21 Jan | ≈70% | ≈55% |
+| Concession before 21 Jan | ≈36% | ≈41% |
+| Concession in total | ≈65% | ≈69% |
+| Claim ends accepted | ≈87% | ≈88% |
+
+On his premise (the decision is above the officer): ≈51% before 21 Jan; ≈78% in total.
+
+**Test, updated: what arrives by 4 pm Fri 4 Dec.**
+
+| What arrives | Concession before 21 Jan | Concession in total |
+|---|---|---|
+| Three items answered, defence restated | ≈10% | ≈50% |
+| A holding line ("seeking instructions", "considering its position") | ≈55% | ≈75% |
+| Nothing (officer on leave 7–11 Dec) | ≈45% | ≈72% |
+| Anything about witnesses: "availability", amending the witness list, a substitute witness | a fight without her if it adds or substitutes; a review if it does not | |
+| "Reviewed its position", draft orders, "without prejudice", a new signatory | settled | settled |
+
+**Discipline.** Nothing he sends changes. The move stays off every page. If the Regulator raises witness availability,
+acknowledge in one line and adopt nothing.
