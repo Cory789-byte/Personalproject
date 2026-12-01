@@ -4448,3 +4448,28 @@ manager or an executive on contract; tested from 8% to 25%. "Same week" = within
   practical question for the Regulator, and the answer has weakened.
 - ⛔ The documents do not show anyone was moved for any purpose. No such suggestion goes on paper.
 - Forecast unchanged: before 21 Jan ≈41%; in total ≈69%; claim ends accepted ≈88%.
+
+**E56 addendum · 2 Dec 2026 (Cory): the Form 29 sequence "almost looked planned".**
+
+| Date | Step | Who decided | Explained by procedure? |
+|---|---|---|---|
+| 22 Apr, 5:08–5:26 pm | Served; routed to HR in 18 minutes | Ms Thorburn | yes: triage; the seven-day objection clock |
+| 30 Apr | Extension sought: needed the 9A "to assess the relevance" | Metro South Legal | yes: a non-party's standard first move |
+| 7 May | No compliance "until after the matter is discussed at the mention on 22 May" | the Commission | yes: the Commission's call |
+| 22 May | Metro South absent; objection deadline set for 5 Jun, 4 pm | Metro South; the Commission | absence was Metro South's choice, noted by the Commissioner |
+| 5 Jun, 3:02 pm | Objection signed by the Chief Executive | Metro South Legal | yes: deadline-day; her signature was a choice |
+| 11 Jun | The Regulator's supplementary disclosure | the Regulator | yes |
+| 25 Jun, 8:31 am | Sealed 64G served on Metro South Legal | Cory | — |
+| 26 Jun, 10:42 am | Exclusion condition created (C Taylor, Corporate Services) | Metro South | no procedure in this sequence explains it |
+| 7 Aug | Form 29 parked; stressors stepped through | the Commission | yes: case management |
+| 10 Aug | Outstanding items withdrawn | Cory | — |
+
+- The legal response looks planned because it was, in the ordinary sense: extend, wait for the mention, object at the
+  deadline with reasons. Part of the timetable was the Commission's, not Metro South's.
+- What their plan did not foresee: the reasons given became his admissions. The most deliberate part of their response
+  is the part now working for him.
+- The one step no procedure explains is 26 Jun, the morning after the 64G reached Metro South Legal. It belongs to the
+  employment track, where s 306 IR Act presumes the reason alleged unless the employer proves otherwise; he need not
+  prove a plan. Metro South will point to its own history (the 8 Sep 2025 attendance letter). ⛔ Date order only; never
+  in the appeal.
+- A plan aimed at him running through the whole sequence: not shown.
