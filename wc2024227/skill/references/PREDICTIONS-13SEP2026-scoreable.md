@@ -4409,3 +4409,9 @@ to send it to.**
   Regulator's side: 30 Oct reply at 3:59 pm for a 4:00 pm deadline. Both acknowledge at once and give substance at the
   deadline. With no date set on the 6 Nov or 27 Nov requests, the hard deadline ahead is 4:00 pm Wed 20 Jan 2027
   (appearances).
+- (Cory: "she is legal, this is legal, and it is her area".) Both parts are true. The legal work was her division's: Ms Ruttan,
+  Principal Lawyer (Health Law), Metro South Legal Services, wrote the 30 Apr extension request (2:59 pm) and handled
+  enquiries on the 5 Jun objection. The records (the two managers' emails, rosters, pay) belong to HR, which is what she
+  sent to the Chief People and Partnerships Officer; HR's Director of Employment Relations, Ms Griffin, served the 30 Apr
+  request on the Registry (3:59 pm). The objection was then signed above both, by the Chief Executive. A routing note
+  splitting records from legal work, not a disclaimer of her area.
